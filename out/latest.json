@@ -1,242 +1,107 @@
 {
   "producer": "gadget-news-radar",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:38:15.162Z",
+  "generatedAt": "2026-12-07T01:50:07.124Z",
   "window": {
-    "startIso": "2026-12-04T20:00:00.000Z",
-    "endIso": "2026-12-05T20:00:00.000Z",
-    "label": "2026-12-05 05:00 〜 2026-12-06 05:00 JST",
-    "dateLabel": "2026-12-06"
+    "startIso": "2026-12-05T20:00:00.000Z",
+    "endIso": "2026-12-06T20:00:00.000Z",
+    "label": "2026-12-06 05:00 〜 2026-12-07 05:00 JST",
+    "dateLabel": "2026-12-07"
   },
   "summary": null,
   "counts": {
-    "total": 219,
+    "total": 140,
     "stars3": 0,
     "stars2": 0,
     "stars1": 0,
-    "unjudged": 219
+    "unjudged": 140
   },
   "items": [
     {
-      "id": "84099a80f39a3bf6",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "id": "434aa9a94a474107",
+      "title": "[スタパ齋藤の「スタパトロニクスMobile」]M5 Max版Mac Studioを4年ぶり新調、PhotoshopもAI高画質化も待ち時間激減!!",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2161361.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 9,
       "groups": [
         "AI・生成AI",
-        "スマホ・PC本体",
-        "実務で使える周辺機器"
+        "新製品・発表",
+        "スマホ・PC本体"
       ]
     },
     {
-      "id": "07fcfabe3b6aefe6",
-      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
-      "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-05T18:00:48.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 8,
-      "groups": [
-        "AI・生成AI",
-        "スマホ・PC本体",
-        "制度・プライバシー"
-      ]
-    },
-    {
-      "id": "8483edbf9d443530",
-      "title": "The return of Cheese Grater: cheeky startup recycles old GPUs into 'personal AI inference station' using Apple's iconic Mac Pro chassis",
-      "url": "https://www.techradar.com/pro/the-return-of-cheese-grater-cheeky-startup-recycles-old-gpus-into-personal-ai-inference-station-using-apples-iconic-mac-pro-chassis",
+      "id": "47fea34b5604f70a",
+      "title": "Nvidia reveals an all-new Kyber Galaxy space data center AI system, set to launch with SpaceX in 2027",
+      "url": "https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex",
       "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-05T14:00:00.000Z",
+      "publishedAt": "2026-12-06T00:20:00.000Z",
       "stars": null,
       "reason": null,
-      "score": 7,
+      "score": 9,
       "groups": [
         "AI・生成AI",
+        "新製品・発表",
         "スマホ・PC本体"
       ]
     },
     {
-      "id": "4d31b180eec381f6",
-      "title": "GPU72基を積んだAIサーバー、丸ごと宇宙へ打ち上げます。NVIDIAとSpaceXのぶっとび計画",
-      "url": "https://www.gizmodo.jp/article/2612-nvidia-spacex-ai-server-space/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T10:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 7,
-      "groups": [
-        "AI・生成AI",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "12de5e45e9141460",
-      "title": "AI時代のマウスは「機械式時計」に近づく？ 創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 7,
-      "groups": [
-        "AI・生成AI",
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "8e6226e244d40ffd",
-      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
-      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-05T01:26:27.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 7,
-      "groups": [
-        "AI・生成AI",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "6dbdc37d9676247b",
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-      "source": "ITmedia NEWS",
-      "region": "国内",
-      "publishedAt": "2026-12-05T00:29:59.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 7,
-      "groups": [
-        "AI・生成AI",
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "175b0aa52e145114",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-04T23:32:35.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 7,
-      "groups": [
-        "AI・生成AI",
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "7a08ac6990cd3a15",
-      "title": "Grok Bot adding Apple Health integration in latest update",
-      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:47:51.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 7,
-      "groups": [
-        "AI・生成AI",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "76fad862dcb16c06",
-      "title": "Copilot can now build that app idea you’ve been sitting on, but there’s a catch",
-      "url": "https://www.digitaltrends.com/computing/copilot-can-now-build-that-app-idea-youve-been-sitting-on-but-theres-a-catch/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T18:05:57.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 6,
-      "groups": [
-        "AI・生成AI",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "02c26214eff47719",
-      "title": "LINEヤフー、Yahoo!メールの件名や送信者アドレスを広告測定サービスへ送信していたことが判明。",
-      "url": "https://smhn.info/202612-lineyahoo-yahoo-mail-widget-login-token-external-transmission",
+      "id": "0738f931c5b0d42d",
+      "title": "Chrome、一部サイトに全画面警告へ。暗号「P-256」の認証局を信頼しなくなるため、2027年3月から",
+      "url": "https://smhn.info/202612-202612-chrome-distrust-p256-certificate-authorities-march-2027",
       "source": "すまほん!!",
       "region": "国内",
-      "publishedAt": "2026-12-05T14:59:34.000Z",
+      "publishedAt": "2026-12-06T14:33:22.000Z",
       "stars": null,
       "reason": null,
-      "score": 6,
+      "score": 7,
       "groups": [
+        "AI・生成AI",
         "新製品・発表",
-        "スマホ・PC本体",
         "制度・プライバシー"
       ]
     },
     {
-      "id": "b5ed1ee73df7a4a1",
-      "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
-      "url": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:07:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 6,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "988e6df8726cdf5e",
-      "title": "Google just changed how Android 18 will be released, and here’s the full timeline",
-      "url": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
-      "source": "Android Authority",
-      "region": "海外",
-      "publishedAt": "2026-12-05T07:33:51.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 6,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "fb805093f79c2946",
-      "title": "完了日時未定。「楽天モバイルAIチャット」システムメンテナンス【2026年12月4日】",
-      "url": "https://jetstream.blog/2026/12/05/rakuten-mobile-ai-chat-maintenance-20261204/",
-      "source": "Jetstream BLOG",
+      "id": "19c8992098aba60c",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "source": "ITmedia NEWS",
       "region": "国内",
-      "publishedAt": "2026-12-05T02:16:56.000Z",
+      "publishedAt": "2026-12-05T22:42:25.000Z",
       "stars": null,
       "reason": null,
-      "score": 6,
+      "score": 7,
       "groups": [
         "AI・生成AI",
         "新製品・発表"
       ]
     },
     {
-      "id": "5966d85f0265cb4a",
-      "title": "開くか閉じるか、それとも――「iPhone Duo」のカメラはどう撮るのがベスト？",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html",
-      "source": "ITmedia Mobile",
+      "id": "8b724a48088198da",
+      "title": "Amazonがオープンウェイトモデル「Ergo」を公開／Googleが「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/06/news003.html",
+      "source": "ITmedia PC USER",
       "region": "国内",
-      "publishedAt": "2026-12-05T02:00:00.000Z",
+      "publishedAt": "2026-12-05T21:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "7ef7a5dce7147857",
+      "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-06T15:16:03.000Z",
       "stars": null,
       "reason": null,
       "score": 6,
@@ -246,82 +111,87 @@
       ]
     },
     {
-      "id": "7a276583ac01b2a7",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T18:51:03.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "027e6e5bb2a6b7a3",
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T16:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "438fb8543dfc67e2",
-      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
-      "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:10:16.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "bc4948da7c358e66",
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "id": "b68409c2c4968ede",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
       "source": "The Verge",
       "region": "海外",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
-        "AI・生成AI"
+        "スマホ・PC本体",
+        "実務で使える周辺機器"
       ]
     },
     {
-      "id": "51a321bd014c603b",
-      "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "id": "75b66408cbf69f6f",
+      "title": "便利さの代償を支払うときがきた。クラウド時代のセキュリティのコストとは",
+      "url": "https://www.gizmodo.jp/article/2611-ai-hacking-security-cloud/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T12:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "制度・プライバシー"
+      ]
+    },
+    {
+      "id": "3c1083fd2a62c331",
+      "title": "Pixel 10以降「スクリーン オートメーション」展開【Pixel Drop】",
+      "url": "https://jetstream.blog/2026/12/06/google-pixel-10-gemini-screen-automation-rollout/",
+      "source": "Jetstream BLOG",
+      "region": "国内",
+      "publishedAt": "2026-12-06T09:37:22.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "11811638fba04758",
+      "title": "「Android 18」最初のβ版登場 HEIC写真をJPEGに変換して共有できる機能など",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/06/news007.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-06T02:57:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "20e6bf56d71da3be",
+      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+      "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
       "source": "Tom's Hardware",
       "region": "海外",
-      "publishedAt": "2026-12-05T12:42:33.000Z",
+      "publishedAt": "2026-12-05T21:00:00.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
-        "AI・生成AI"
+        "スマホ・PC本体",
+        "実務で使える周辺機器"
       ]
     },
     {
-      "id": "e4753bdbf4801332",
-      "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
-      "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
-      "source": "Tom's Hardware",
+      "id": "de9e873ad9967df9",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
       "region": "海外",
-      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
       "stars": null,
       "reason": null,
       "score": 5,
@@ -330,12 +200,115 @@
       ]
     },
     {
-      "id": "ab471117aa7f4ac5",
-      "title": "Chrome and Firefox are scrambling to stay ahead of AI’s growing code-breaking capabilities",
-      "url": "https://www.digitaltrends.com/computing/chrome-firefox-ai-security-threats/",
+      "id": "50fd1e7c83d750d7",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-06T17:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "fb3623615be25da7",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "59c6f2f7c7dfd345",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "1762402e94e8e93a",
+      "title": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models are far less likely to cheat while carry…",
+      "url": "https://www.techradar.com/pro/security/a-model-that-cheats-on-low-stakes-tasks-points-to-larger-problems-in-settings-where-the-stakes-are-higher-report-claims-openai-and-anthropics-newest-models-are-far-less-likely-to-cheat-while-carrying-out-complex-tasks",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "ae8b77f23ab2e5af",
+      "title": "ズルトラ比率の巨大7.5インチ小型タブ「HONOR X10 Note」実機が流出。通話もできるらしい",
+      "url": "https://smhn.info/202612-honor-x10-note-7-5-inch-tablet-leak",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-06T13:56:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "c8ba99f6ff384145",
+      "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
+      "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-06T12:09:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "db73a65a7eade945",
+      "title": "やっぱり次のPCもSurfaceかな。第12世代のSurface Proがキーボード込みで約5万8000円引き",
+      "url": "https://ascii.jp/elem/000/004/458/4458246/?rss",
+      "source": "ASCII.jp",
+      "region": "国内",
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体",
+        "実務で使える周辺機器",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "db0134d3d13800d8",
+      "title": "OpenAI and Anthropic stop sharing cryptography research after discovering weaknesses in internet security",
+      "url": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/",
       "source": "Digital Trends",
       "region": "海外",
-      "publishedAt": "2026-12-05T12:25:25.000Z",
+      "publishedAt": "2026-12-06T07:19:48.000Z",
       "stars": null,
       "reason": null,
       "score": 5,
@@ -345,550 +318,41 @@
       ]
     },
     {
-      "id": "f51d4f4ec0c47f4d",
-      "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
-      "url": "https://www.techradar.com/pro/security/hackers-build-zero-click-attacks-in-microsoft-copilot-new-releak-campaign-looks-to-steal-data-from-victims",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "e46c3de455522456",
-      "title": "I connected multiple Gmail accounts to ChatGPT — here’s how you can too",
-      "url": "https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/",
-      "source": "Android Authority",
-      "region": "海外",
-      "publishedAt": "2026-12-05T10:00:28.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "5523f4d5a7ade9e0",
-      "title": "Why an MIT professor wants AI toys to stop saying 'I love you'",
-      "url": "https://www.techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "bf60cddd9b6cec59",
-      "title": "VZMORE iX9 Max mini PC review: A capable machine for the office and studio",
-      "url": "https://www.techradar.com/pro/vzmore-ix9-max-mini-pc-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T09:20:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "7ca53a1c1d7fb338",
-      "title": "Macもようやくタッチ機能か…新型MacBook Proを1週間使ってみた感想レビュー",
-      "url": "https://ascii.jp/elem/000/004/457/4457649/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "スマホ・PC本体",
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "85b3365bf06b2792",
-      "title": "楽天証券の情報漏えい、原因は「ステージ環境の脆弱性」と「申請の不備」 補償についても検討へ",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news039.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:56:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "新製品・発表",
-        "制度・プライバシー"
-      ]
-    },
-    {
-      "id": "2f5af7509c9caf8a",
-      "title": "ORICO 最大110TB対応5ベイHDD/SSDケースを発表-8種RAIDモード・150W内蔵電源・USB 3.0 230MB/s転送・アルミ＋80mm静音ファン冷却で大容量ワークステーションを構築",
-      "url": "https://ascii.jp/elem/000/004/458/4458264/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:55:22.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "新製品・発表",
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "c809ff80f3003d57",
-      "title": "'What are my people typing into AI, and where does it go?': Study warns estate agents are pumping AI platforms full of private client info",
-      "url": "https://www.techradar.com/pro/what-are-my-people-typing-into-ai-and-where-does-it-go-study-warns-estate-agents-are-pumping-ai-platforms-full-of-private-client-info",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T07:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "2071d58ee82858ec",
-      "title": "Android 18 just dropped early with Google finally going after your phone’s lag problem",
-      "url": "https://www.digitaltrends.com/phones/android-18-just-dropped-early-and-google-is-finally-going-after-your-phones-lag-problem/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T07:11:45.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "cc1f53f93d66d8c3",
-      "title": "Android/iOS「Google フォト」思い出ゲーム導入へ",
-      "url": "https://jetstream.blog/2026/12/05/google-photos-memories-games-rollout/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-04T23:01:08.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "09944af324465185",
-      "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
-      "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
-      "source": "Android Authority",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:40:20.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "b2508ca7a5af6ac5",
-      "title": "AWS on how it wants to give companies all the tools they need to succeed with AI",
-      "url": "https://www.techradar.com/pro/in-an-era-of-times-of-great-change-there-are-people-who-always-try-to-do-the-same-thing-they-did-yesterday-and-hope-for-a-different-outcome-aws-vp-swami-sivasubramanian-on-how-it-wants-to-give-companies-all-the-tools-they-need-to-succeed-with-ai",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "11896e67b16cf8fb",
-      "title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html",
-      "source": "PC Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-04T21:06:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "ed9cdf28a7a60d69",
-      "title": "4枚挿しでも150万円以下！ 35万円台の32GBカード「Intel Arc Pro B70」がアキバに登場 品薄のRTX 5090は118万円モデルが再入荷",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news006.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-04T21:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "63e40cfe33844293",
-      "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "1310f90fc1822448",
-      "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory",
-      "url": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:53:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "0586a07454b6fbda",
-      "title": "I found one prompt that can make your AI think differently",
-      "url": "https://www.techradar.com/ai-platforms-assistants/i-found-one-prompt-that-can-make-gemini-chatgpt-and-claude-think-differently-and-sometimes-about-furbies",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "323fcc6cd465b443",
-      "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
-      "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:15:29.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "スマホ・PC本体",
-        "制度・プライバシー"
-      ]
-    },
-    {
-      "id": "15700c820d0d6288",
-      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
-      "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-05T18:53:27.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "a7ff31b4fa0d7bae",
-      "title": "YoAgain is a gloriously dumb app reminding us what the internet used to be about",
-      "url": "https://www.digitaltrends.com/social-media/in-a-world-of-ai-bros-yoagain-is-here-to-remind-us-that-sometimes-all-you-need-is-a-yo/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T18:53:10.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "169b2362f1e28b29",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:58:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "f9fe27b8a16a3e99",
-      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:18:36.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "3bf9e5673a334810",
-      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:11:20.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "474563e97175b33b",
-      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:47:15.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "c54abc63b420c587",
-      "title": "鳥の卵だけを食べる新種のヘビを発見。食べ方が独特です",
-      "url": "https://www.gizmodo.jp/article/new_egg-eating-snake_species/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T13:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "090c28e801532477",
-      "title": "China is already using AI to break into top US agencies like CIA and FBI, says report",
-      "url": "https://www.digitaltrends.com/computing/china-linked-hackers-ai-cia-fbi-breaches/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T13:08:14.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "23035fe7f1473d67",
-      "title": "地球温暖化でネット回線に影響？ 海底ケーブルに潜む断線リスクとは",
-      "url": "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "8bcc8d770c916444",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "549c8ac0ab5f351e",
-      "title": "Hubless, dual-swingarm Yamaha looks like an alien spaceship",
-      "url": "https://newatlas.com/motorcycles/mwm-custom-xtrememax-v2/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "c5e4e119bb78c60a",
-      "title": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested",
-      "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
-      "source": "Android Authority",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:00:13.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "6745e5daaaadc887",
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "51034e2220b698e9",
-      "title": "Google「Gemini Drop」特設サイト閉鎖",
-      "url": "https://jetstream.blog/2026/12/05/google-gemini-drop-site-closed/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:50:29.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "76bc1ce918f5c505",
-      "title": "会議が終わったあとの仕事はAIにお任せ！ 議事録からメール作成までこなせる「Plaud Note Pro Flow Edition」が20％オフ",
-      "url": "https://ascii.jp/elem/000/004/458/4458249/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "6c366e0849499f5b",
-      "title": "Android 18’s dessert codename is a Japanese treat you’ve probably never tried",
-      "url": "https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/",
-      "source": "Android Authority",
-      "region": "海外",
-      "publishedAt": "2026-12-05T08:48:51.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "34770ed2a5f8f54d",
-      "title": "カブアンド株主は退会できない――表記巡り炎上 「誤解を招く表記となっておりました」と運営元",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news040.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:20:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "b58fc617fe825e48",
-      "title": "壊れるタイミングって被る、火星でも。NASAの探査車と探査機が同時にストップ",
-      "url": "https://www.gizmodo.jp/article/nasa-mars-mission-trouble/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "315aef3b29843e7e",
-      "title": "【2026年11月】月間アクセスランキング：ブラックフライデー関連のニュースに注目集まる",
-      "url": "https://orefolder.jp/2026/12/monthly-ranking-2026-11/",
+      "id": "4dbe1f26725673db",
+      "title": "Google、Android 18 Beta 1をリリース！ベータ版の配信サイクルを約2週間ごとに変更",
+      "url": "https://orefolder.jp/2026/12/android-18-beta-1/",
       "source": "OREFOLDER",
       "region": "国内",
-      "publishedAt": "2026-12-05T07:58:56.000Z",
+      "publishedAt": "2026-12-06T07:15:38.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "c55dff041f42cc76",
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-06T06:38:32.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
       "groups": [
         "AI・生成AI"
       ]
     },
     {
-      "id": "45a85ad0bb1eeb56",
-      "title": "【本日の価格バグ】ベルキン20,000mAhバッテリーが2,247円。10,000ｍAhモデルより安いミラクル",
-      "url": "https://www.gizmodo.jp/article/2612-belkin-20000mah-battery-sale/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "3d599a4471273481",
-      "title": "How to watch Dead Water online from anywhere – stream for *FREE*",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/watch-dead-water-online-from-anywhere-stream-for-fre",
+      "id": "5583cdfaf830f461",
+      "title": "Google just dropped Android 18 beta 1 — here's how to get started",
+      "url": "https://www.techradar.com/phones/android/google-just-dropped-android-18-beta-1-heres-how-to-get-started-with-it-and-when-the-full-update-will-be-launching",
       "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-05T07:15:00.000Z",
+      "publishedAt": "2026-12-06T15:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -897,96 +361,12 @@
       ]
     },
     {
-      "id": "48ce4fff2b883982",
-      "title": "TerraMasterの外付けストレージやNASが最大21％オフ！",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news037.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "5f734216857befa2",
-      "title": "Yahoo!関連アプリから外部送信の不具合 最長7年間、不審なメールへの警戒を呼びかけ",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news038.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T06:25:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "026c8e7bffdf0584",
-      "title": "YouTube just made mass-producing AI songs a whole lot less profitable, and real artists should be cheering",
-      "url": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T03:23:46.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "f1cdb1dc461f0ce9",
-      "title": "最長21日駆動のスマートウォッチ「Xiaomi Smart Band 11」がAmazonブラックフライデーで13％オフ",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news007.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T01:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "3a65350ce13675dd",
-      "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus",
-      "url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:31:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "e6d742cb36a7bf18",
-      "title": "Google Health’s December update lets you search for stats and customize your dashboard",
-      "url": "https://www.digitaltrends.com/phones/google-health-5-14-metric-search-today-tab/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:02:27.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "39bdbcb844cfb85d",
-      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
-      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+      "id": "6265d860e276b0cb",
+      "title": "Apple developing new fake leather material to replace TechWoven: report",
+      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
       "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-04T22:54:59.000Z",
+      "publishedAt": "2026-12-06T15:21:36.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -995,12 +375,29 @@
       ]
     },
     {
-      "id": "aefbe5122325de33",
-      "title": "Here's why iPhone 18 production keeps getting delayed",
-      "url": "https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:28:02.000Z",
+      "id": "6d7351ffe85adcdd",
+      "title": "メガネ型ディスプレイ「RayNeo GT」が1万2883円引きの4万97円。GT Maxも1万197円引き、Amazonブラックフライデー",
+      "url": "https://smhn.info/202612-rayneo-gt-gt-max-amazon-black-friday-2026",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-06T15:04:41.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "実務で使える周辺機器",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "a25af021c576610a",
+      "title": "[みんなのケータイ]iPhone Duoを購入して1カ月。どうしても気になった2つの「惜しい」ポイント",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2161338.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1009,12 +406,40 @@
       ]
     },
     {
-      "id": "c5943ad4230efedf",
-      "title": "Unity showcases AI vibecoding tools to build your next game, people warn of a flood of slop",
-      "url": "https://www.digitaltrends.com/computing/unity-showcases-ai-vibecoding-tools-to-build-your-next-game-people-warn-of-a-flood-of-slop/",
-      "source": "Digital Trends",
+      "id": "89bfc1707ad52a3c",
+      "title": "iPad+iPhoneでデュアル画面の完成。あらゆる三脚を網羅したUlanziスタンド、ヘンタイすぎる",
+      "url": "https://www.gizmodo.jp/article/2612-ulanzi-ma67-smartphone-stand/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T13:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "16591b0e3c2d5dcd",
+      "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "source": "Tom's Hardware",
       "region": "海外",
-      "publishedAt": "2026-12-04T21:46:59.000Z",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "131e893001ae458c",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1023,12 +448,40 @@
       ]
     },
     {
-      "id": "9bc66fdb69da6aa7",
-      "title": "Samsung P9 portable SSD review: Fast transfer speeds make it tailor-made for creative professionals",
-      "url": "https://www.techradar.com/pro/samsung-p9-portable-ssd-review",
-      "source": "TechRadar",
+      "id": "fd64433da6f1f3bc",
+      "title": "新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと",
+      "url": "https://www.gizmodo.jp/article/android-malware-pre-installed/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "16b0e2cfdd356df7",
+      "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
+      "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-04T21:45:00.000Z",
+      "publishedAt": "2026-12-06T10:00:22.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "da931ee60a8670af",
+      "title": "レトロさをお耳に。コモドール x FiiOの50ドル有線イヤホン",
+      "url": "https://www.gizmodo.jp/article/2612-commodore-fiio-talkback-earphones/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1037,12 +490,12 @@
       ]
     },
     {
-      "id": "3ac8ac1a414e4af8",
-      "title": "T-Mobile Pixel users are getting their November and December updates at once",
-      "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
-      "source": "Android Authority",
+      "id": "3fd48e7aede53acf",
+      "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
+      "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
+      "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-04T21:21:28.000Z",
+      "publishedAt": "2026-12-06T06:07:02.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1051,26 +504,40 @@
       ]
     },
     {
-      "id": "416881be12d3a7fa",
-      "title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html",
-      "source": "PC Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-04T21:09:00.000Z",
+      "id": "1a2b9a33e823313a",
+      "title": "Think AI isn’t funny? Researchers are teaching it how to land a punchline",
+      "url": "https://www.digitaltrends.com/cool-tech/think-ai-isnt-funny-researchers-are-teaching-it-how-to-land-a-punchline/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-06T05:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
       "groups": [
-        "スマホ・PC本体"
+        "AI・生成AI"
       ]
     },
     {
-      "id": "c0b65e30e858c027",
-      "title": "「SOPPY多機能MP3プレーヤー」発売 音楽やラジオを再生、18段階の速度調整や録音機能に対応",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news105.html",
-      "source": "ITmedia Mobile",
+      "id": "72f6b28f55629a36",
+      "title": "ホンダの新時代を告げる最上位SUV「アヴァンシア」登場！ 快適な移動空間とGemini活用に注目",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwZEZxWElZZER0cWdTU1VWSlF5MnFOQ2ZlZ08xYnhnN2N4SUYyOEY1RkhnNk5LSmpyZFlLb2luV3BTeFlTcG9udUxzREU?oc=5",
+      "source": "GetNavi web",
       "region": "国内",
-      "publishedAt": "2026-12-04T21:00:00.000Z",
+      "publishedAt": "2026-12-06T03:30:41.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "e394858f11a256ba",
+      "title": "Xiaomi Clip unboxing and hands-on",
+      "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-06T03:07:02.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1079,12 +546,12 @@
       ]
     },
     {
-      "id": "dc32cb4e3f5de4c9",
-      "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:44:46.000Z",
+      "id": "3fe75ee28ca02974",
+      "title": "丸型ディスプレイのスマートウォッチ「CMF Watch 3 Pro」、28％オフで1万円以下に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/06/news005.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-06T01:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1093,12 +560,12 @@
       ]
     },
     {
-      "id": "1ff9908f23a07c3b",
-      "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new",
-      "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
-      "source": "Android Authority",
+      "id": "ffd6b465f73fcf11",
+      "title": "Home tinkerer builds a data center in his coffee table made up of a Ryzen 9 5900 desktop, HP Envy laptop, and Google Pixel smartphone",
+      "url": "https://www.techradar.com/pro/home-tinkerer-builds-a-data-center-in-his-coffee-table-made-up-of-a-ryzen-9-5900-desktop-hp-envy-laptop-and-google-pixel-smartphone",
+      "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-04T20:43:46.000Z",
+      "publishedAt": "2026-12-06T00:05:00.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -1107,12 +574,40 @@
       ]
     },
     {
-      "id": "aa094c6772274c77",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
+      "id": "56298a59538301c3",
+      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+      "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+      "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "publishedAt": "2026-12-05T21:06:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "8849e00b88b07f2e",
+      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+      "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-05T20:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "a2af61062f0f0e75",
+      "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
+      "url": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T15:05:00.000Z",
       "stars": null,
       "reason": null,
       "score": 3,
@@ -1121,12 +616,26 @@
       ]
     },
     {
-      "id": "465610b726dbee8c",
-      "title": "Android Auto finally gets YouTube, but it’s not quite what Google promised",
-      "url": "https://www.digitaltrends.com/cars/android-auto-finally-gets-youtube-but-its-not-quite-what-google-promised/",
-      "source": "Digital Trends",
+      "id": "1001d67f19e9a1ea",
+      "title": "【特選キーボード】約1万円で買えるお手頃キーボードを3製品選ぶならコレ！",
+      "url": "https://ascii.jp/elem/000/004/458/4458309/?rss",
+      "source": "ASCII.jp",
+      "region": "国内",
+      "publishedAt": "2026-12-06T11:45:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "228906f7b9c554e1",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "url": "https://www.wired.com/review/akai-mpc-sample/",
+      "source": "WIRED",
       "region": "海外",
-      "publishedAt": "2026-12-05T12:32:34.000Z",
+      "publishedAt": "2026-12-06T11:05:00.000Z",
       "stars": null,
       "reason": null,
       "score": 3,
@@ -1135,1554 +644,1061 @@
       ]
     },
     {
-      "id": "95fcb155eb7220e9",
-      "title": "INNOCN 40C1R MAX レビュー：40インチ/UWQHD/200Hz/1msの「ちょうどいい」モニター",
-      "url": "https://orefolder.jp/2026/12/innocn-40c1r-max-revieww/",
+      "id": "b44153e7c071a576",
+      "title": "ギリギリクリスマス。Google ストア「Pixel 11 Pro Fold」Obsidian 512GB販売再開",
+      "url": "https://jetstream.blog/2026/12/06/google-store-pixel-11-pro-fold-obsidian-512gb-christmas-delivery-20261206/",
+      "source": "Jetstream BLOG",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:08:58.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "a87598fcb6908c64",
+      "title": "Google ストア「Pixel 10a」128GB一気に全色販売再開",
+      "url": "https://jetstream.blog/2026/12/06/google-store-pixel-10a-128gb-all-colors-sales-resumed-20261206/",
+      "source": "Jetstream BLOG",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:01:56.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "f9c8f6bb2c9b4463",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "制度・プライバシー"
+      ]
+    },
+    {
+      "id": "4e3a8ed43e49733c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "制度・プライバシー"
+      ]
+    },
+    {
+      "id": "08b664719efdfa53",
+      "title": "How to watch Strike: The Running Grave online from anywhere – stream for *FREE*",
+      "url": "https://www.techradar.com/entertainment/how-to-watch/watch/how-to-watch-strike-the-running-grave-online-from-anywhere-stream-for-free",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T19:27:12.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "356d99c3a25bd288",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-06T18:25:27.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "50bfa01d6906e6dc",
+      "title": "Vote on your favorite phone of 2026: final round",
+      "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-06T18:21:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "18e2bb2f9952c7e5",
+      "title": "How to watch Our Scottish Hotel online for FREE — stream Andy Murray Hotel series from anywhere",
+      "url": "https://www.techradar.com/entertainment/tv-shows/watch-our-scottish-hotel-online-for-free-stream-andy-murray-hotel-series-from-anywhere",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T17:56:20.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "f93ca112d19242b9",
+      "title": "GTA 6 vice president of animation says Rockstar decided ‘early on’ to ‘push the variation in character sizes and body types,’ which meant animators had to ‘adopt new techniques compared to a tradition…",
+      "url": "https://www.techradar.com/gaming/gta-6-vice-president-of-animation-says-rockstar-decided-early-on-to-push-the-variation-in-character-sizes-and-body-types-which-meant-animators-had-to-adopt-new-techniques-compared-to-a-traditional-approach",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T17:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "75fb5a6b58ffddc6",
+      "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:06:54.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "4c1cc20424b6a259",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "18c5bb9ae0d2ed20",
+      "title": "Edifier Hecate G5 Max review: Battery for weeks",
+      "url": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "830d8092de30ea72",
+      "title": "Rayman Legends Retold composer says it would be ‘fun to have another go at Banjo’ and reveals the franchise that he would ‘love to work on’ but knows will ‘never happen’",
+      "url": "https://www.techradar.com/gaming/rayman-legends-retold-composer-says-it-would-be-fun-to-have-another-go-at-banjo-and-reveals-the-franchise-that-he-would-love-to-work-on-but-knows-will-never-happen",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "eaa9d37c0361996d",
+      "title": "DJ KOO、ド派手なサンタ姿で横浜のイルミネーション点灯！キッズサンタとスケートショー披露",
+      "url": "https://getnews.jp/archives/3760090",
+      "source": "ガジェット通信",
+      "region": "国内",
+      "publishedAt": "2026-12-06T15:40:43.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "0b534c81f6f885f6",
+      "title": "[本日の一品]置時計レベルの巨大文字盤を備えた\"デカデジ\"腕時計",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162028.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "cac2af0c9313051a",
+      "title": "Xerox forced to fix printer QR code after it sends UK users to adult websites",
+      "url": "https://www.techradar.com/pro/xerox-forced-to-fix-printer-qr-code-after-it-sends-uk-users-to-adult-websites",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "ac1060eb44ee5ab8",
+      "title": "Cut your bills before January’s energy price cap rise with these 6 expert tips from a heating expert",
+      "url": "https://www.techradar.com/home/energy-saving/make-your-heating-more-efficient-this-winter-ahead-of-januarys-energy-price-cap-rise-dimplex-ceo-ciaran-murphy-shares-6-easy-tweaks-to-lower-your-household-bills",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "97bb2d49015a7056",
+      "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+      "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T14:40:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "734b88411afed96d",
+      "title": "Steam game lets you build your own GPU from scratch",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T14:20:41.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "932fbdbda88acb49",
+      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+      "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-06T14:17:15.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "35a5ff7eee7b69e7",
+      "title": "野菜の千切りがスイスイ進む！貝印の「極刃」は収納までよくできていた",
+      "url": "https://getnews.jp/archives/3760089",
+      "source": "ガジェット通信",
+      "region": "国内",
+      "publishedAt": "2026-12-06T14:15:54.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "6b221addceb2fb56",
+      "title": "機能停止で音信不通だった人工衛星、57年ぶりに信号発信",
+      "url": "https://www.gizmodo.jp/article/2612-relay-2-zombie-satellite-signal/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "b912d479199e5aa2",
+      "title": "How to watch Tottenham vs Arsenal: FREE live streams, team news, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "url": "https://www.techradar.com/entertainment/football/watch-tottenham-vs-arsenal-premier-league-2026-27-free",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T13:45:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "c06393f990f8ac89",
+      "title": "The 4K Blu-rays I’m most excited for in December 2026 — from Spider-Man to a David Lynch noir",
+      "url": "https://www.techradar.com/televisions/blu-ray/the-4k-blu-rays-im-most-excited-for-in-december-2026-from-spider-man-to-a-classic-david-lynch-noir",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T13:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "6de42ef7a0f0c65b",
+      "title": "Ankerのバッテリー、このスペック・ストラップ付で3,000円未満はコスパ最強",
+      "url": "https://www.gizmodo.jp/article/2612-amazon-ankerpowerbank-3-pfs/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T13:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "65507e60a3a752db",
+      "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T13:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "b6579b1c6b4f1359",
+      "title": "最強生物クマムシの新種発見。生殖器がかなり奇妙らしい",
+      "url": "https://www.gizmodo.jp/article/2612-new-tardigrade-species-discovered/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "43fd9c9978f8ee5a",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "8a5a862d0093e5db",
+      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T12:44:33.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "30f3ccd3bc6c8053",
+      "title": "3万円の差はやっぱり大きい。ブラックフライデーセール終盤、M5搭載MacBook Airが20万円切り",
+      "url": "https://ascii.jp/elem/000/004/458/4458250/?rss",
+      "source": "ASCII.jp",
+      "region": "国内",
+      "publishedAt": "2026-12-06T12:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": [
+        "スマホ・PC本体",
+        "実務で使える周辺機器",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "305d163a9de7e948",
+      "title": "How to watch Sale vs Exeter: FREE live streams, TV channels and kick-off time for PREM Rugby 2026/27 fixture",
+      "url": "https://www.techradar.com/entertainment/rugby/sale-vs-exeter-free-prem-rugby-2026-27",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T12:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "38b074351d994771",
+      "title": "【食事中閲覧注意】スーパーエルニーニョ、北米で牛のふん尿の大洪水を招く危険",
+      "url": "https://www.gizmodo.jp/article/2612-super-el-nino-california-dairy-manure-flood-risk/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "484213d3734378f8",
+      "title": "Keurig Alta review: rich espresso from compostable coffee tabs make this the future of single-serve",
+      "url": "https://www.techradar.com/home/coffee-machines/keurig-alta-review",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "413aae31d723e103",
+      "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "80d8b861697936d9",
+      "title": "How to watch Newcastle vs Sunderland: Live Streams, TV channels, kick-off time & team news for Tyne-Wear derby",
+      "url": "https://www.techradar.com/entertainment/football/-newcastle-vs-sunderland-premier-league-tyne-wear-derby",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T11:20:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "ecd9186e62237a86",
+      "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "e53648bc856df1a2",
+      "title": "The Nextbase 622GW dash cam captures great 4K footage — and it couldn't be easier to use",
+      "url": "https://www.techradar.com/vehicle-tech/dash-cams/the-range-topping-nextbase-622gw-dash-cam-boasts-excellent-4k-potential-and-its-worth-paying-a-bit-more-for",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "635467014734ce18",
+      "title": "Oppo Enco X4 review: these premium AirPods Pro rivals miss the mark",
+      "url": "https://www.techradar.com/audio/earbuds-airpods/opp-enco-x4-review",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "0601d62a46a26159",
+      "title": "厚切りになったOrca echo。最安価格は明日まで",
+      "url": "https://www.gizmodo.jp/article/2612-keychron-orca-echo-normal-profile-discount/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "56c20717d9f115ee",
+      "title": "HP Smart Tank 7603 (7605) ink tank printer review: This cartridge-free machine does almost everything I want in a home office printer",
+      "url": "https://www.techradar.com/pro/hp-smart-tank-7603-ink-tank-printer-review",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "480f0fb76daf7a37",
+      "title": "Slouch Task One review: A slim-line model that perches between task seat and full-blown ergonomic office chair",
+      "url": "https://www.techradar.com/pro/slouch-task-one-office-chair-review",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "a6b0562f6ace3781",
+      "title": "'Sovereignty is now a question of who can switch access to your data off': IT leaders increasingly fear geopolitics could cut off the tech they rely on every day",
+      "url": "https://www.techradar.com/pro/sovereignty-is-now-a-question-of-who-can-switch-access-to-your-data-off-it-leaders-increasingly-fear-geopolitics-could-cut-off-the-tech-they-rely-on-every-day",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "9a8d269404468d87",
+      "title": "How to watch UK Championship Snooker Final 2026: FREE live streams for Trump vs Wu",
+      "url": "https://www.techradar.com/entertainment/sport/how-to-watch-uk-championship-snooker-final-2026-trump-vs-wu-free",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "669282bd63c566fa",
+      "title": "【天才の発想】たった1,595円。世の中のペットボトルがみんなLEDランタンに転生する",
+      "url": "https://www.gizmodo.jp/article/2612-gentos-led-work-light-pet-bottle-lantern/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T09:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "dd127c4b01a9c14f",
+      "title": "Baseus U2 Pro review: two 3K lenses and a motion-tracking spotlight so you don't miss a thing",
+      "url": "https://www.techradar.com/home/home-security/baseus-u2-pro-review",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T09:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "c2e044201a9a8083",
+      "title": "折りたためるフル鍵盤。電子ピアノ「ORIPIA」がさらに進化、ベロシティにも対応",
+      "url": "https://www.gizmodo.jp/article/oripia-foldable-digital-piano-velocity/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "593415ca99d27183",
+      "title": "1台で5ポート追加。2,955円でお迎えできる「バケモノ顔した充電器」",
+      "url": "https://www.gizmodo.jp/article/2612-ugreen-45w-5port-charger/",
+      "source": "GIZMODO JAPAN",
+      "region": "国内",
+      "publishedAt": "2026-12-06T07:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "ce05a818be2120e8",
+      "title": "Kamatera VPS hosting review",
+      "url": "https://www.techradar.com/pro/kamatera-vps-hosting-review",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T07:10:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "f2e4ee22810e1ba5",
+      "title": "'Secondary characters are competing for attention in a world that’s constantly coming at you, and a storyline that feels urgent' — GTA 6 game writer explains why side characters had to have 'real dept…",
+      "url": "https://www.techradar.com/gaming/secondary-characters-are-competing-for-attention-in-a-world-thats-constantly-coming-at-you-and-a-storyline-that-feels-urgent-gta-6-game-writer-explains-why-side-characters-had-to-have-real-depth",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T07:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "de03a5c1bc505021",
+      "title": "「d払い」でUSJの貸切ナイトに500組1000人を招待、1000円以上の決済で抽選",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161963.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-06T03:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "39a338add7a0b17c",
+      "title": "Rainbow Six Siege creative director feels 'pride and excitement' when adding new Operators for players from different countries — 'A Rainbow operator can come from anywhere, and we're always looking f…",
+      "url": "https://www.techradar.com/gaming/rainbow-six-siege-creative-director-feels-pride-and-excitement-when-adding-new-operators-for-players-from-different-countries-a-rainbow-operator-can-come-from-anywhere-and-were-always-looking-for-different-opportunities",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T02:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "b8a69a0669bfef98",
+      "title": "TikTokの「ペアレンタルコントロール」が刷新、教師向けガイドの公開も",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161654.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-06T01:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "9ffa5d7e16aac2db",
+      "title": "Instagram is rolling out a recommendation-free feed for US teens",
+      "url": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-06T00:08:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "aeaacee8c4ae98b2",
+      "title": "Quordle hints and answers for Sunday, December 6 (game #1777)",
+      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-6-december-2026",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "e9cd9a600f8ff0c4",
+      "title": "NYT Connections hints and answers for Sunday, December 6 (game #1274)",
+      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-6-december-2026",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "6dbc336817187496",
+      "title": "NYT Strands hints and answers for Sunday, December 6 (game #1008)",
+      "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-6-december-2026",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "b4a65f5a51589bb3",
+      "title": "Russian social media giant VK sneaks back onto Apple App Store disguised as a dog-owner app",
+      "url": "https://www.techradar.com/pro/russian-social-media-giant-vk-sneaks-back-onto-apple-app-store-disguised-as-a-dog-owner-app",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-05T23:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "c8cf4abdb11a9851",
+      "title": "PayPay銀行、キャンペーンで円定期預金1年ものに税引前 年1.7%の金利",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2162109.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-05T22:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "cf6725d1bf21bad1",
+      "title": "‘We want players to be constantly presented with a feeling of wonder’ — GTA 6 senior design director hopes players feel ‘a mixture of emotions’ while exploring all Leonida has to offer",
+      "url": "https://www.techradar.com/gaming/we-want-players-to-be-constantly-presented-with-a-feeling-of-wonder-gta-6-senior-design-director-hopes-players-feel-a-mixture-of-emotions-while-exploring-all-leonida-has-to-offer",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-05T22:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "36c44e87c8a9dc1a",
+      "title": "PayPayカード、海外の店舗で10％還元 年末年始の旅行が対象",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2162101.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-05T21:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "69cd96645768bfdf",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-05T20:55:57.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "522bd8ee1c33eef6",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-05T20:33:04.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "4e372c2d22284d2b",
+      "title": "HomeView is great, but its widgets have room for improvement",
+      "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-05T20:06:09.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "92d1bddc9b0a150d",
+      "title": "10 years later, No Man’s Sky is modern gaming’s greatest comeback story",
+      "url": "https://www.techradar.com/gaming/10-years-later-no-mans-sky-is-modern-gamings-greatest-comeback-story",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-05T20:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "2801bcde5b294187",
+      "title": "Mouse jiggling, email scheduling and unnecessary meetings: These are the tricks remote workers (allegedly) use to look busy at work",
+      "url": "https://www.techradar.com/pro/mouse-jiggling-email-scheduling-and-unnecessary-meetings-these-are-the-tricks-remote-workers-allegedly-use-to-look-busy-at-work",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-06T19:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": [
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "92eb407a162de7c6",
+      "title": "Intel has agreed there is a Hyper-Threading flaw across multiple CPU generations, and a fix may never arrive",
+      "url": "https://www.digitaltrends.com/computing/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-and-a-fix-may-never-arrive/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-06T18:00:22.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "c378092d3ce1abc7",
+      "title": "Rustic off-grid tiny house makes 238 sq ft go a long way",
+      "url": "https://newatlas.com/tiny-houses/thoreau-indigo-river-tiny-homes/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-06T16:03:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "bb7b8ab723539eda",
+      "title": "ジュネーブ時計グランプリ受賞【ルイ・ヴィトン】「タンブール アーティー・オートマタ」が放つ極彩色の衝撃 - WATCHNAVI Salon",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeWlTZWxhbmhYQTNPdjBqTE9ZV2l1X1dYQmdRRVpCbWhaYzdSQnU5WUtsQlozaVhkQVpjb3RSZjUyRkZJVGNRRW51V3Qya2VEY3pCYg?oc=5",
+      "source": "GetNavi web",
+      "region": "国内",
+      "publishedAt": "2026-12-06T12:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "31feb1c24a5e4218",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "url": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-06T11:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "345f3d1d469e2d14",
+      "title": "【5選企画】ブラックフライデーでこれは買いたい業務用冷凍食品",
+      "url": "https://ascii.jp/elem/000/004/458/4458308/?rss",
+      "source": "ASCII.jp",
+      "region": "国内",
+      "publishedAt": "2026-12-06T11:10:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "52602a2d85ae2356",
+      "title": "【冬こそビール】各社のビール24缶入り、ブラックフライデーで比較してまとめ買い",
+      "url": "https://ascii.jp/elem/000/004/458/4458307/?rss",
+      "source": "ASCII.jp",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "adc194673bd5387a",
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "f27a5cd8d1763005",
+      "title": "ヨドバシカメラ「Fitbit Air」Berry/Sleepy Blue販売再開",
+      "url": "https://jetstream.blog/2026/12/06/yodobashi-google-fitbit-air-berry-sleepy-blue-sales-resumed-20261206/",
+      "source": "Jetstream BLOG",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:24:04.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "9d0c3da35725eabc",
+      "title": "Amazon「Fitbit Air」Obsidian/Lavender販売再開",
+      "url": "https://jetstream.blog/2026/12/06/amazon-google-fitbit-air-obsidian-lavender-sales-resumed-20261206/",
+      "source": "Jetstream BLOG",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:17:28.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "d0673aa55f750766",
+      "title": "Indian sticks a 12.3-inch touchscreen on a motorcycle",
+      "url": "https://newatlas.com/motorcycles/indian-motorcycle-2027-powerplus-scout-models/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:03:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "fb96c07250317848",
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "9221cf7a3dd8adfc",
+      "title": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
+      "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-06T09:06:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": [
+        "スマホ・PC本体",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "e3bf30b843786834",
+      "title": "レンズ売れ筋トップ10！ ソニーの標準ズームが首位奪還【ヨドバシカメラ売れ筋ランキング】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4SWJkT09Wby12bXhiU1ExU2c5VWt6QUc5b3h6NGpMQUsxR2VBTWdxTUZISkVwS1RaWEtXaVllRXJlMEtycW1LMjZEcm8?oc=5",
+      "source": "GetNavi web",
+      "region": "国内",
+      "publishedAt": "2026-12-06T08:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "220fd891c2386339",
+      "title": "Nvidia, look away. Intel just launched a Super GPU before you did",
+      "url": "https://www.digitaltrends.com/computing/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-06T06:32:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "fcae3c2a4928a911",
+      "title": "Insta360 drops the world's first autofocus action cam",
+      "url": "https://newatlas.com/photography/insta360-acepro3-action-camera-autofocus-variable-aperture/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-06T04:03:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "7448bee88a0e7d57",
+      "title": "Science says higher blood pressure is linked to faster aging. Your wearable might just come in handy",
+      "url": "https://www.digitaltrends.com/wearables/science-says-higher-blood-pressure-is-linked-to-faster-aging-your-wearable-might-just-come-in-handy/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-06T03:03:24.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "d39d88c7bf68838f",
+      "title": "週間スマホ業界ピックアップ – Amazon Music&YouTubeで2026年の振り返り！ほか",
+      "url": "https://orefolder.jp/2026/12/weekly-news-2026-49/",
       "source": "OREFOLDER",
       "region": "国内",
-      "publishedAt": "2026-12-05T11:00:55.000Z",
+      "publishedAt": "2026-12-06T03:00:13.000Z",
       "stars": null,
       "reason": null,
-      "score": 3,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
+      "score": 1,
+      "groups": []
     },
     {
-      "id": "fc399d316800b36e",
-      "title": "タッチ＆ペン対応の「6Kディスプレー」がすごい。6Kに“描きまくれる”贅沢さに感激",
-      "url": "https://ascii.jp/elem/000/004/457/4457771/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "fcb8193c6aefd5f3",
-      "title": "【16GBメモリー搭載】ポイント込みで10万円強！ レノボ「IdeaPad Slim 3」は実用度の高い1台",
-      "url": "https://ascii.jp/elem/000/004/458/4458262/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:40:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "62a5e3f3c9160d69",
-      "title": "安くて、しかもあのキオクシア 128GBのmicroSDが2000円切りなら、とりあえず買っておきたい",
-      "url": "https://ascii.jp/elem/000/004/458/4458257/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "494a0dfee71e477a",
-      "title": "ワイヤレス充電でスマホが熱くなるのが気になる人へ！ 冷却ファンを内蔵したESRの25W充電器に注目",
-      "url": "https://ascii.jp/elem/000/004/458/4458248/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "4fecccc7ebe96356",
-      "title": "ORICO、1台12役のコンパクトタワー型電源タップを発表--AC×8＋USB-C×2＋USB-A×2・PD20W急速充電・一括スイッチ・雷ガード・PSE認証でデスク周りをすっきり整理",
-      "url": "https://ascii.jp/elem/000/004/458/4458258/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:36:16.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "8c3f22209e7060e3",
-      "title": "Snap-on audio deck lets you get creative with your old music",
-      "url": "https://newatlas.com/home-entertainment/teenage-engineering-epbc1-cd-player/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-05T03:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "c33fef08e1cc8ea0",
-      "title": "値上げなしで在庫あり！楽天モバイル「Pixel 10a」256GB",
-      "url": "https://jetstream.blog/2026/12/05/rakuten-mobile-pixel-10a-256gb-in-stock-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T02:28:19.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "4ca14ee25dddf4a2",
-      "title": "Apple’s latest AppleCare+ price changes bring good and bad news for Mac owners",
-      "url": "https://www.digitaltrends.com/computing/apples-latest-applecare-price-changes-bring-good-and-bad-news-for-mac-owners/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T01:39:53.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "492f89eb10704b58",
-      "title": "ニコンがF2.8通しの超広角ズームレンズ「NIKKOR Z DX 8-16mm f/2.8 VR」開発発表！ 12-24mm相当をカバー",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RUXNrSjhUNUlCYVYxam9wWGMyQjdaTzJ2ZkJkb085UF9tdDVkOUItYV9WcWYxTVRUSlQ4NjBUN1JwQUJGakhweGJCb3g?oc=5",
+      "id": "4cf3bf9331bb189e",
+      "title": "ニコンのシネマレンズから推し活バッグまで「Inter BEE 2026」で見つけた注目アイテム14選",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qV2RobGg5a2lfdDA4dGh4WkpJUFcyanFkR0tWanU2aXBFVlp2TFR3RkFZd29ZaWRqenV5aGFWZXhscUgzYVdvcHBXUko?oc=5",
       "source": "GetNavi web",
       "region": "国内",
-      "publishedAt": "2026-12-05T01:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "c6da159326b910df",
-      "title": "今日タブ大幅刷新！Android/iOS「Google Health」v5.14リリースノート公開",
-      "url": "https://jetstream.blog/2026/12/05/google-health-v5-14-release-notes/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-04T22:50:49.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "725150a3853b9a50",
-      "title": "例年よりかなり早め！Google Pixel「Android 18 Beta 1」リリース",
-      "url": "https://jetstream.blog/2026/12/05/google-pixel-android-18-beta-1-release/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-04T22:12:16.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "76021c920f950419",
-      "title": "Experts warn hackers can crack Linux firewalls using a 21-year-old security flaw",
-      "url": "https://www.techradar.com/pro/security/experts-warn-hackers-can-crack-linux-firewalls-using-a-21-year-old-security-flaw",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:20:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "制度・プライバシー"
-      ]
-    },
-    {
-      "id": "65974c9cf80299da",
-      "title": "'Reliable connectivity isn’t just an IT consideration; it’s fundamental': Is poor Wi-Fi putting your SMB sales at risk this Christmas?",
-      "url": "https://www.techradar.com/pro/reliable-connectivity-isnt-just-an-it-consideration-its-fundamental-is-poor-wi-fi-putting-your-smb-sales-at-risk-this-christmas",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T17:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "f41bec2b674a4103",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "3997492f3c2e2206",
-      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
-      "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "7a8762607f9674f7",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "31c7cc40d7dd042a",
-      "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
-      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T16:13:39.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "ccfb15e21419d70f",
-      "title": "European data center builders could be waiting six years to get connected to the power",
-      "url": "https://www.techradar.com/pro/european-data-center-builders-could-be-waiting-six-years-to-get-connected-to-the-power",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T16:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "4fa12ebb52f06281",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "0430570819587773",
-      "title": "WhatsApp third-party group chats announced in Europe by Meta",
-      "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:07:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "f3180e39e8c0ed58",
-      "title": "China proposes limits on 'excessive emotional companionship' for robots",
-      "url": "https://www.techradar.com/tech/china-proposes-limits-on-excessive-emotional-companionship-for-robots-government-says-humanoids-need-one-click-off-switch-for-intimate-interactions",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "b476373b093c9732",
-      "title": "How to watch England vs Ukraine: FREE live streams, TV channels and kick-off time for 2027 Women's World Cup play-off 2nd leg, team news",
-      "url": "https://www.techradar.com/entertainment/football/england-vs-ukraine-free-2027-womens-world-cup-play-off-2nd-leg",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "09dd1eefc5d6e8ce",
-      "title": "Hetzner Cloud hosting review",
-      "url": "https://www.techradar.com/pro/hetzner-cloud-hosting-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "c4cb25361a540408",
-      "title": "残り時間が“減っていく”のが見える。キングジムの超ミニなバータイマーを仕事で使ってみた",
-      "url": "https://getnews.jp/archives/3759992",
-      "source": "ガジェット通信",
-      "region": "国内",
-      "publishedAt": "2026-12-05T14:15:17.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "477547e61531bd46",
-      "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
-      "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:06:03.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "9c5614163e3b141f",
-      "title": "What to watch on TV this weekend: Netflix, Disney+, Peacock",
-      "url": "https://www.techradar.com/entertainment/live/what-to-watch-on-tv-this-weekend",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:03:21.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "17c47421d1acb28a",
-      "title": "「暖房つけてるのに寒い」「なんだかぼうっとする」冬のお部屋の不快感をまとめて解決する方法",
-      "url": "https://getnews.jp/archives/3759990",
-      "source": "ガジェット通信",
-      "region": "国内",
-      "publishedAt": "2026-12-05T14:00:09.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "bee672b1805772a9",
-      "title": "ウェッブ宇宙望遠鏡がまた記録更新。史上最も遠い銀河（しかも超宇宙初期）の画像が公開",
-      "url": "https://www.gizmodo.jp/article/2612-jwst-most-distant-galaxy-mom-z14/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T14:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "8db77d42d5353e9d",
-      "title": "Rayman Legends Retold composer says he tried to retain the ‘spirit’ of the original score but also tried to make it more ‘mature’ — ‘The audio director wanted Rayman to be more of a teenager than a ki…",
-      "url": "https://www.techradar.com/gaming/rayman-legends-retold-composer-says-he-tried-to-retain-the-spirit-of-the-original-score-but-also-tried-to-make-it-more-mature-the-audio-director-wanted-rayman-to-be-more-of-a-teenager-than-a-kid-for-this-game",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "e755d0cf128db7f0",
-      "title": "There's a sneaky way to watch Man Utd vs Coventry for *FREE*",
-      "url": "https://www.techradar.com/entertainment/football/theres-a-sneaky-way-to-watch-man-utd-vs-coventry-premier-league-free",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T13:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "70c809c48ec1bc29",
-      "title": "Solitaire is having a moment",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "ebf0fa891f4aa200",
-      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts",
-      "url": "https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "99b22e6d6346ec7a",
-      "title": "How to watch Leeds vs Ipswich: Live streams, TV channels, team news & kick-off time for Premier League 2026/27 fixture",
-      "url": "https://www.techradar.com/entertainment/football/watch-leeds-vs-ipswich-premier-league-2026-27",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:45:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "639b2c353c14bec9",
-      "title": "わずか200W〜300W。ポタ電で動かせる省エネファンヒーター、見つけた",
-      "url": "https://www.gizmodo.jp/article/2612-low-wattage-fan-heater-portable-power/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T12:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "e84b33df0c306d00",
-      "title": "The world's largest floating offshore wind farm just got official approval",
-      "url": "https://www.techradar.com/science/climate-change/the-worlds-largest-floating-offshore-wind-farm-just-got-official-approval-and-its-265-turbines-could-power-up-to-6-million-homes",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "89e281208f6b1497",
-      "title": "USB-Cを乗っ取れ。世界中のUSB-Cが今日からMagSafeっぽくなる",
-      "url": "https://www.gizmodo.jp/article/2612-cio-usb-c-magsafe-connector/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2f18305de17f1478",
-      "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "70e7577dbbac7014",
-      "title": "JBL Cove M1 review: refined looks, but this speaker still loves a bassline",
-      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jbls-cove-m1-is-a-demure-looking-multi-room-smart-speaker-but-dont-let-it-fool-you-it-still-brings-that-jbl-bass",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "6a1293a049812262",
-      "title": "NFL Week 13 preview: 5 must-watch games you can’t miss this weekend",
-      "url": "https://www.techradar.com/entertainment/nfl-week-13-preview-5-must-watch-games-you-cant-miss-this-weekend",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "bfaa39a7b7401c97",
-      "title": "速っ。持ち上げた段ボールにその場で印刷。これなら柄違いの箱を在庫しなくていい",
-      "url": "https://www.gizmodo.jp/article/2612-sailor-robotics-box-printing/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "6df6b2e6f01b1876",
-      "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
-      "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "120c32513dcd0ba5",
-      "title": "DJI Power Auro 2000 Elite review: A portable power station for your home office backup",
-      "url": "https://www.techradar.com/pro/dji-power-auro-2000-elite-portable-power-station-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "65895e9436240f6b",
-      "title": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera",
-      "url": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/",
-      "source": "Android Authority",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:00:05.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "004ccc8f83bd8686",
-      "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
-      "url": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "1b68c2a2e5501571",
-      "title": "The Division 2 Echoes of Central Park composer explains how he balanced the ‘grounded, tactical action’ of The Division with ‘a degree of psychological horror and mystery’ — ‘I wanted there to be a pe…",
-      "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-explains-how-he-balanced-the-grounded-tactical-action-of-the-division-with-a-degree-of-psychological-horror-and-mystery-i-wanted-there-to-be-a-persistent-sense-of-uncertainty-in-the-music",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2d61500893ffdb14",
-      "title": "そのクルマ、閉じ込められたときに脱出できますか？",
-      "url": "https://www.gizmodo.jp/article/2612-amazon-basic-emergency-escape-hammer/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "198f47faafa90bd3",
-      "title": "How to watch Chelsea vs Liverpool: Free Live Streams, TV channels & kick-off time for Premier League 2026/27 fixture, team news",
-      "url": "https://www.techradar.com/entertainment/football/chelsea-vs-liverpool-free-premier-league-2026-27",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T09:40:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "8d7155073edfa39a",
-      "title": "+9％pt&5,000円引き！楽天ビック「motorola edge 70 fusion」",
-      "url": "https://jetstream.blog/2026/12/05/rakuten-biccamera-motorola-edge-70-fusion-points-boost-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:30:06.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "958374fbae74d46a",
-      "title": "13%引き！「motorola edge 70 fusion」発売以来の超特価【Amazon ブラックフライデー】",
-      "url": "https://jetstream.blog/2026/12/05/motorola-edge-70-fusion-amazon-black-friday-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:17:16.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "a561a2effaa4f16f",
-      "title": "Oppo Find X10 will get a new color in the UK next week",
-      "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T09:07:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "e919100f2f14ac80",
-      "title": "ForexVPS VPS hosting review",
-      "url": "https://www.techradar.com/pro/forexvps-vps-hosting-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T09:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "3b094543b5335628",
-      "title": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
-      "url": "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "d7fabfc4ca12dafe",
-      "title": "モトローラの新型スマホ「edge 70 fusion」が早くも約1万円引き！ 7000mAhなのに厚さ8mm未満",
-      "url": "https://ascii.jp/elem/000/004/458/4458127/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": [
-        "新製品・発表",
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "b9ae7446a4136634",
-      "title": "Philips Hue Play Screen Sync camera review: it's the simplest way to sync your Hue lights with your TV, but a Sync Box is better for gaming",
-      "url": "https://www.techradar.com/home/smart-lights/philips-hue-play-screen-sync-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2643aedbe4c2387d",
-      "title": "RTX 5070でメモリ16GBか、RTX 5060でメモリ24GBか。どちらも21万9800円のレノボ「LOQ」",
-      "url": "https://ascii.jp/elem/000/004/458/4458097/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": [
-        "スマホ・PC本体",
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "5b14529ad6c8d9a3",
-      "title": "冬から始めるランニング、虎の巻",
-      "url": "https://www.gizmodo.jp/article/317298/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "89d7e0f9286d381d",
-      "title": "大人でもお菓子、食べたいよね。編集部の好きなお菓子",
-      "url": "https://www.gizmodo.jp/article/2612-editorial-favorite-snacks/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T06:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "0c9d8d462e484ee0",
-      "title": "大滝詠一、宇多田ヒカル、ウータンクランなどが登場。コクヨのキャンパスノートに",
-      "url": "https://www.gizmodo.jp/article/kokuyo_campus-note_artists_collaboration/",
-      "source": "GIZMODO JAPAN",
-      "region": "国内",
-      "publishedAt": "2026-12-05T06:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "21ebb2ff7ebfbab7",
-      "title": "GTA 6 vice president of design explains how one issue could have ‘some unintended consequence’ that affected a different part of the game because of the ‘interconnected nature of all the systems’",
-      "url": "https://www.techradar.com/gaming/gta-6-vice-president-of-design-explains-how-one-issue-could-have-some-unintended-consequence-that-affected-a-different-part-of-the-game-because-of-the-interconnected-nature-of-all-the-systems",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T06:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "3a11eadec56ef612",
-      "title": "Fitbit’s co-founder on buying smartwatches for seniors and his new platform Luffu",
-      "url": "https://www.techradar.com/health-fitness/as-an-early-warning-signal-i-think-theyre-really-important-fitbits-co-founder-on-buying-smartwatches-for-seniors-his-new-platform-luffu-and-how-to-help-your-older-relative-set-their-smartwatch-up",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T06:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "60ee2d834e8b27f8",
-      "title": "ドコモの料金プラン改定 ahamoのリニューアル感を高めた理由は？",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T04:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "a4526eef637a12f4",
-      "title": "Huawei's wide Pura flagship said to feature dual periscope cameras",
-      "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T03:01:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "bb633504d0959077",
-      "title": "WAON POINTやAEON Payのキャンペーンまとめ【12月5日最新版】 トップバリュ購入で3％還元、5日はポイント利用で20％還元も",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news020.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T02:44:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "1f86e5c3c2e414a9",
-      "title": "4キャリアの“無料海外ローミング競争”が激化 楽天モバイルが10GBに増量できた理由と狙い",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T02:28:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "1df613d9bd9b396b",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "665a22feaf0d3615",
-      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-05T01:29:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2ac1628e88ec1026",
-      "title": "PlayStation Pulse Wireless Headset review: ultra-expansive sound on a budget",
-      "url": "https://www.techradar.com/gaming/gaming-accessories/playstation-pulse-wireless-headset-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T01:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "c41741ad761b7662",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "4be4e26937a06e4a",
-      "title": "NYT Connections hints and answers for Saturday, December 5 (game #1273)",
-      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-5-december-2026",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "61453f9cd0212b91",
-      "title": "NYT Strands hints and answers for Saturday, December 5 (game #1007)",
-      "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-5-december-2026",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "5a4093d50a512de7",
-      "title": "Quordle hints and answers for Saturday, December 5 (game #1776)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-5-december-2026",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "223e6e4a553d4342",
-      "title": "How to watch Sacred Jewel online – stream on Prime Video",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/watch-sacred-jewel-online-stream-on-prime-video",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-04T23:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "5e2a4ec96aee6827",
-      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
-      "url": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:58:39.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "cc8be51ea572c9ac",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:22:13.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "552772799c139148",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:07:35.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "ee6e49c666621b39",
-      "title": "Ukraine launches even more Starlink drones despite a 100mph limit — as Elon Musk and the State Department continue to play a game of hot potato over responsibility",
-      "url": "https://www.techradar.com/pro/ukraine-launches-even-more-starlink-drones-despite-a-100mph-limit-as-elon-musk-and-the-state-department-continue-to-play-a-game-of-hot-potato-over-responsibility",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "9d31ae110ebbafa3",
-      "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
-      "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:50:32.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "fa95fd00e194612f",
-      "title": "Three new Apple Home Collection accessories now available to order",
-      "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:37:31.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "d457c1c6b88cced8",
-      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2e0142d1001b0752",
-      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:10:39.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "de80ce686baebf16",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2a1a500dda5f1789",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:51:06.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "75242ab176a8dd8d",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "source": "Ars Technica Gear & Gadgets",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:37:49.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "f55a4c7a690b7a3c",
-      "title": "CarPlay gains a new app in an uncommon category",
-      "url": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:26:07.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "a27878c0641c4e29",
-      "title": "DigitalOcean VPS hosting review",
-      "url": "https://www.techradar.com/pro/digitalocean-vps-hosting-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-04T20:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "320419d2b613f708",
-      "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off",
-      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T18:07:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "b1c7b3a45dd07d09",
-      "title": "'Wearable surfboard' lets anyone catch a wave",
-      "url": "https://newatlas.com/outdoors/skue-kombiboard-surfing-bodysurfing/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-05T16:03:00.000Z",
+      "publishedAt": "2026-12-06T02:15:00.000Z",
       "stars": null,
       "reason": null,
       "score": 1,
       "groups": []
     },
     {
-      "id": "481c37ad7d9a220a",
-      "title": "TikTok is turning teenage boys’ insecurities into a toxic looksmaxxing rabbit hole",
-      "url": "https://www.digitaltrends.com/social-media/tiktok-has-a-toxic-looksmaxxing-problem-and-teenage-boys-are-paying-the-price/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-05T15:54:45.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "ad8ab30bcfe65d09",
-      "title": "The Ups and Downs of Robot Sounds",
-      "url": "https://spectrum.ieee.org/robot-sounds",
-      "source": "IEEE Spectrum",
-      "region": "海外",
-      "publishedAt": "2026-12-05T14:00:01.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "488d90d3f75f5839",
-      "title": "ノルケイン インディペンデンスの新章──新設計ブレスレットと初となる36mm径モデル - WATCHNAVI Salon",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbzU4WXplOWRQMGhEb1phakxLazNvTlB6US0tNmhQUVRVN1p5dmFucWI2dTF3UFpiM3JxMXJhUi1hUVMzNkVDS0w1bkxtYUllVmJVeQ?oc=5",
+      "id": "cd7ef28601b7ca73",
+      "title": "芸人カメラマンならではの撮影ノウハウをユーモアたっぷりに解説『加賀翔のカメラの歩き方』",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoRnl0WXFrbHd1cElzeFVsNmhCUDdvQlJ3aG5wUTVFT01LVjAtT3l2TURmbEJkMGNmU0Y3V01aazZ6YWtkcXVodWRSVzU?oc=5",
       "source": "GetNavi web",
       "region": "国内",
-      "publishedAt": "2026-12-05T12:15:00.000Z",
+      "publishedAt": "2026-12-06T01:15:00.000Z",
       "stars": null,
       "reason": null,
       "score": 1,
       "groups": []
     },
     {
-      "id": "67841c894df1a473",
-      "title": "一人暮らしには炊飯器より炊飯鍋！ 料理にも使えて、安い、しかも直火炊きで美味しいですよ！",
-      "url": "https://ascii.jp/elem/000/004/458/4458267/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "eba52cf2537bede4",
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "6a2fcee00bf2c366",
-      "title": "Google Store 表参道「Fitbit Air」Fog在庫切れ",
-      "url": "https://jetstream.blog/2026/12/05/google-store-omotesando-fitbit-air-fog-sold-out-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:47:08.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "eb2256e66af8f115",
-      "title": "在庫あり！ヨドバシカメラ「Fitbit Edge」Obsidian/Fog販売再開",
-      "url": "https://jetstream.blog/2026/12/05/yodobashi-google-fitbit-edge-obsidian-fog-sales-resumed-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:38:16.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "7c7a29623d01bd38",
-      "title": "在庫あり！ビックカメラ「Fitbit Edge」Fog販売再開",
-      "url": "https://jetstream.blog/2026/12/05/google-fitbit-edge-fog-biccamera-sales-resumed-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:32:30.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "3eda83dbdb1ad4fd",
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "071d36ac2487a0ff",
-      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-      "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T10:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "26f57148ea153fa0",
-      "title": "先代メインMC・空見みあが久しぶりの復帰で補佐役に。「コスマップ撮影会 vol.31」開催",
-      "url": "https://ascii.jp/elem/000/004/457/4457023/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "baaf406d79c62641",
-      "title": "Somebody Made a Better Desktop App for Spotify",
-      "url": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "7a62948bb7f97884",
-      "title": "World's first commercial airliner cleared for fully autonomous takeoff",
-      "url": "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/",
+      "id": "5283421fad1ad59a",
+      "title": "Genesis has arrived, if our time with the 2026 GV80 is anything to go by",
+      "url": "https://newatlas.com/automotive/review-2026-genesis-gv80-coupe-suv/",
       "source": "New Atlas",
       "region": "海外",
-      "publishedAt": "2026-12-05T09:03:00.000Z",
+      "publishedAt": "2026-12-06T01:03:00.000Z",
       "stars": null,
       "reason": null,
       "score": 1,
       "groups": []
     },
     {
-      "id": "30abb175bb7a99a5",
-      "title": "“パナじゃない”けど日本製！ 東芝の充電池はお手頃価格で買いやすい",
-      "url": "https://ascii.jp/elem/000/004/458/4458263/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "e1b303fff808d69e",
-      "title": "在庫あり！Joshin「Fitbit Edge」Obsidian/Fog販売再開",
-      "url": "https://jetstream.blog/2026/12/05/joshin-google-fitbit-edge-obsidian-fog-sales-resumed-20261204/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:01:49.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "31fdb24c3825fd82",
-      "title": "エディオン「Fitbit Air」全4モデル販売再開",
-      "url": "https://jetstream.blog/2026/12/05/edion-google-fitbit-air-fitbit-air-all-4-models-sales-resumed-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:04.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "29b7e809425d2f82",
-      "title": "【SUPER GT】前人未到のGT500クラス4連覇はならず！ 36号車「au TOM'S GR Supra」を襲った最終戦終盤の悲劇",
-      "url": "https://ascii.jp/elem/000/004/458/4458209/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "a6847a04546cfe8e",
-      "title": "在庫あり！ジョーシン「Fitbit Air」Obsidian/Sleepy Blue販売再開",
-      "url": "https://jetstream.blog/2026/12/05/google-fitbit-air-obsidian-sleepy-blue-joshin-sales-resumed-20261205/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-05T07:52:05.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "b07a98e9032724ef",
-      "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback",
-      "url": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-05T06:07:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "599f3b992ebc83de",
-      "title": "睡眠・情緒計測できる軽量スマートウォッチ「HUAWEI Band 11 Pro」が23％オフの9158円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news031.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:57:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "fd6ad71add68b587",
-      "title": "リュックやバッグに取り付けたままケーブルを手元まで伸ばして充電できる「TORRAS FlexLine PearlGo」がセールで16％オフの9190円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news030.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:54:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "f75ed24078e5c12c",
-      "title": "散らかりがちなスマホの充電場所を壁面にまとめたい人に適した「山崎実業 ウォール モバイル充電＆収納ラック 3段 タワー 1877」がセールで15％オフの2063円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news027.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:44:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "bf623fb8dcffa92c",
-      "title": "タッチパッドと十字キーを備えた「Ewin ミニキーボード」がセールで34％オフの2835円に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news026.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:37:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "c29c31489979e71f",
-      "title": "タッチパッドとテンキーを切り替えて使える「Ewin ワイヤレス折りたたみキーボード 大型タッチパッド・テンキー付き」がセールで42％オフの6127円に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news025.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:31:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "210c7fee9a654d12",
-      "title": "横スクロール用のサイドホイールを備えた静音ワイヤレスマウス「サンワダイレクト 400-MAWBT207」がセールで20％オフの3980円に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news024.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:26:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "daf048396a7fdf1c",
-      "title": "タッチパッド付きで日本語配列の「Ewin 折りたたみワイヤレスキーボード」がセールで18％オフの5738円に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news023.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:17:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "0452ca12c4bf6e37",
-      "title": "左右分割レイアウトを採用したテンキー付きの「EWIN エルゴノミクスワイヤレスキーボード」がセールで19％オフの1万6000円に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news022.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:07:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "f9430fc13c895267",
-      "title": "3台マルチペアリング対応のパンタグラフキーボード「サンワダイレクト 400-SKB082BG」がセールで15％オフの5480円に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news021.html",
-      "source": "ITmedia PC USER",
-      "region": "国内",
-      "publishedAt": "2026-12-05T02:57:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "実務で使える周辺機器",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "c47cb012d7dc174d",
-      "title": "45-sec motorized mobile habitat reimagines rooftop tent camping",
-      "url": "https://newatlas.com/tents/mohab-altus-dual-motor-rooftop-tent/",
+      "id": "e2632e0283e28d58",
+      "title": "7-gear grill unfolds to synchronize your meat flipping",
+      "url": "https://newatlas.com/outdoor-cooking/geared-flipper-grill-peaktrekker/",
       "source": "New Atlas",
       "region": "海外",
-      "publishedAt": "2026-12-05T02:33:00.000Z",
+      "publishedAt": "2026-12-05T23:03:00.000Z",
       "stars": null,
       "reason": null,
       "score": 1,
       "groups": []
     },
     {
-      "id": "dcb1aebb557e23db",
-      "title": "一眼カメラ売れ筋トップ10！ OM SYSTEM「PEN」ダブルズームキットが初登場【ヨドバシカメラ売れ筋ランキング】",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zVlRHamlqbFBzNm1LR2swUURNdmdDOWpDQlk2RFhEVTBWMEdYTnZJLVRCbEo1elgxdEY4NzFDX0VFbjQ1LUZ3MTdjWHE?oc=5",
-      "source": "GetNavi web",
-      "region": "国内",
-      "publishedAt": "2026-12-05T02:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "4ab9ea1dfe1571e7",
-      "title": "Review: I trusted this Radio Flyer ebike with my most precious cargo",
-      "url": "https://newatlas.com/bicycles/review-radio-flyer-via-pro-ebike/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-05T00:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "562cac7dc21540e4",
-      "title": "PUBG’s creator’s studio has filed for bankruptcy, here’s what went wrong",
-      "url": "https://www.digitaltrends.com/gaming/pubgs-creators-studio-has-filed-for-bankruptcy-heres-what-went-wrong/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-04T22:50:47.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "135286946585b091",
-      "title": "Justin Bieber is bringing back the colorful wired earbuds I loved growing up",
-      "url": "https://www.digitaltrends.com/home-theater/justin-bieber-is-bringing-back-the-colorful-wired-earbuds-i-loved-growing-up/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-04T21:09:28.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "87a036f463075565",
-      "title": "「GEO クリスマスSALE 2026」12月12日に開始 中古スマホ割引セールも同時開催",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news094.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-04T21:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "3ada65779c2990da",
-      "title": "ゲーミングPCではおなじみの水冷システムをタブレットにも！ REDMAGIC「Astra 2」が約7000円引き",
-      "url": "https://ascii.jp/elem/000/004/458/4458215/?rss",
+      "id": "2e8a41bd01919782",
+      "title": "ゴジラのシルエットがかっこいい！ コラボノートPC、FMV直販で10%オフ！",
+      "url": "https://ascii.jp/elem/000/004/458/4458197/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 0,
@@ -2692,12 +1708,12 @@
       ]
     },
     {
-      "id": "1e6aa0f75fd3f9c6",
-      "title": "ファンなら必見。ゴジラコラボのノートPCが、FMV直販サイトで10%オフ！",
-      "url": "https://ascii.jp/elem/000/004/458/4458196/?rss",
+      "id": "0e3f5657dfcb5d42",
+      "title": "FMV直販で複数のモデルがセール中！ 11.6型ノートPCは、なんと9万円台！",
+      "url": "https://ascii.jp/elem/000/004/458/4458193/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "publishedAt": "2026-12-06T11:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": 0,
@@ -2707,12 +1723,12 @@
       ]
     },
     {
-      "id": "121646b291382ba7",
-      "title": "11.6型ノートPCは、なんと9万円台！ FMV直販で複数のモデルがセール中！",
-      "url": "https://ascii.jp/elem/000/004/458/4458192/?rss",
+      "id": "27aa66f93e073f65",
+      "title": "コスパを気にするゲーマー注目！ 今RTX 5070搭載ノートが25万円未満【ブラックフライデーセール】",
+      "url": "https://ascii.jp/elem/000/004/458/4458301/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 0,
@@ -2722,57 +1738,12 @@
       ]
     },
     {
-      "id": "cbc66eee03a2a9c3",
-      "title": "16型・RTX 5060搭載なのに、厚さ2cm未満、重さ2kg切り！ GIGABYTEのゲーミングノートPCが約8万5000円引き",
-      "url": "https://ascii.jp/elem/000/004/458/4458214/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 0,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "88331eaf50110578",
-      "title": "コスパ重視ゲーマーなら20万円以下でRTX 5060搭載のゲーミングノートPCは迷わず買いでしょう！",
-      "url": "https://ascii.jp/elem/000/004/458/4458211/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 0,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "7f3e601824134906",
-      "title": "SnapdragonでOKなら、32GBの900gアンダーのノートPCが20万円切り！ ASUS「Zenbook SORA」が買い",
-      "url": "https://ascii.jp/elem/000/004/458/4458261/?rss",
-      "source": "ASCII.jp",
-      "region": "国内",
-      "publishedAt": "2026-12-05T08:20:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 0,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "8e31bc096cae5170",
-      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+      "id": "5e381fb521152ff7",
+      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
+      "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
       "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-05T12:47:10.000Z",
+      "publishedAt": "2026-12-06T13:47:06.000Z",
       "stars": null,
       "reason": null,
       "score": -1,
@@ -2781,12 +1752,12 @@
       ]
     },
     {
-      "id": "41fabec29861c00b",
-      "title": "単体の稼働時間はAirPodsの3倍。「Beats Solo Buds」という最高の携帯性が7,981円で手に入る",
-      "url": "https://www.gizmodo.jp/article/2612-beats-solo-buds-review/",
+      "id": "677557aa2b63170b",
+      "title": "開いて90cm、しまって6.5cm。家が広く使える「使いたいときだけデスク」が安い",
+      "url": "https://www.gizmodo.jp/article/2612-yamazen-folding-desk/",
       "source": "GIZMODO JAPAN",
       "region": "国内",
-      "publishedAt": "2026-12-05T09:30:00.000Z",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": -1,
@@ -2795,12 +1766,12 @@
       ]
     },
     {
-      "id": "249ab959755f7e5e",
-      "title": "スタンド、手持ち、三脚接続の3つのモードで使える「UGREEN MagSafe対応スマホスタンド」がセールで31％オフの2079円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news035.html",
+      "id": "03a797996e0e7876",
+      "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法 狙い目は実質24円と型落ちモデル？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/06/news010.html",
       "source": "ITmedia Mobile",
       "region": "国内",
-      "publishedAt": "2026-12-05T04:11:00.000Z",
+      "publishedAt": "2026-12-06T05:09:00.000Z",
       "stars": null,
       "reason": null,
       "score": -1,
@@ -2809,12 +1780,12 @@
       ]
     },
     {
-      "id": "490692e6d86c3870",
-      "title": "フルマラソンから日常の健康管理までサポートする「HUAWEI WATCH GT Runner 2」が36％オフ",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news034.html",
-      "source": "ITmedia Mobile",
+      "id": "da015465ea70808c",
+      "title": "「楽天24エクスプレス」1周年キャンペーン、最大30％オフクーポンを配布",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161383.html",
+      "source": "ケータイ Watch",
       "region": "国内",
-      "publishedAt": "2026-12-05T04:05:00.000Z",
+      "publishedAt": "2026-12-05T22:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": -1,
@@ -2823,68 +1794,12 @@
       ]
     },
     {
-      "id": "0c7304bef5b8683d",
-      "title": "ポケモンのイーブイをデザインしたオープンイヤー型イヤフォン「Soundcore C50i イーブイモデル」がセールで21％オフの1万990円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news033.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T04:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -1,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "8ab98c7f2626cc5d",
-      "title": "周囲の音を聞きながら音楽やオンライン会議を楽しむのに適したイヤーカフ型イヤフォン「ゼンハイザー ACCENTUM Clip」がセールで19％オフの2万5800円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news032.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:59:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -1,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "2bbdf44ca83a2c3e",
-      "title": "約21日間使えるスマートウォッチ「HUAWEI WATCH GT 6 Pro」が31％オフの3万3120円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news029.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:51:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -1,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "e27e7c934e089283",
-      "title": "周りを気にせず音楽を聴きながら外出やランニングをするのに適したオープンイヤーイヤフォン「JVCケンウッド Victor HA-NP80T」がセールで11％オフの1万6000円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news028.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-05T03:50:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -1,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "08575466279c5668",
-      "title": "最大21万円オフ！ パソコンショップSEVEN、全10商品を対象に12月6日限定セール",
-      "url": "https://ascii.jp/elem/000/004/457/4457414/?rss",
+      "id": "77541750f8b1dc36",
+      "title": "RTX 5090搭載PCが23万2000円引き！ 12月7日限定セール",
+      "url": "https://ascii.jp/elem/000/004/457/4457468/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
@@ -2893,12 +1808,12 @@
       ]
     },
     {
-      "id": "f6de11275e1fe446",
-      "title": "【自作カレーに】ブラックフライデーでカレー粉買うぞ！ アスキーのカレー好きの評価付き",
-      "url": "https://ascii.jp/elem/000/004/458/4458266/?rss",
+      "id": "62bd33b368a80e9f",
+      "title": "【ブラックフライデー終了直前】おかずに困ったときは缶詰だ！ 買っておきたい缶詰4選",
+      "url": "https://ascii.jp/elem/000/004/458/4458310/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T11:05:00.000Z",
+      "publishedAt": "2026-12-06T12:45:00.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
@@ -2907,12 +1822,12 @@
       ]
     },
     {
-      "id": "889929604b9bfa81",
-      "title": "4K/144HzとフルHD/288Hzを自由に切替できる便利なゲーミングディスプレーが3万円台【ブラックフライデーセール】",
-      "url": "https://ascii.jp/elem/000/004/458/4458204/?rss",
+      "id": "8eff6ab953c7ac57",
+      "title": "FMVの14.0型モバイルノート「FMV WU2-L3」が、Core Ultra 5搭載で23万9800円から！",
+      "url": "https://ascii.jp/elem/000/004/458/4458201/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "publishedAt": "2026-12-06T12:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
@@ -2921,26 +1836,12 @@
       ]
     },
     {
-      "id": "090e237e4cb21545",
-      "title": "掃除機のゴミ捨ては月1回程度でいい!? シャークのコードレス掃除機が3万980円",
-      "url": "https://ascii.jp/elem/000/004/458/4458171/?rss",
+      "id": "f6541a3469339ceb",
+      "title": "21万円台でRTX 5060＆32GBメモリー搭載。ゲーミングPC買い替えるなら決断のときだ！",
+      "url": "https://ascii.jp/elem/000/004/458/4458305/?rss",
       "source": "ASCII.jp",
       "region": "国内",
-      "publishedAt": "2026-12-05T10:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -2,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "4e2b483475f177a8",
-      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-      "url": "https://www.wired.com/story/hungryroot-promo-code/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-05T06:00:00.000Z",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
