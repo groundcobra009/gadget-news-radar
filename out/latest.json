@@ -1,44 +1,109 @@
 {
   "producer": "gadget-news-radar",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T08:58:22.446Z",
+  "generatedAt": "2026-12-15T14:57:45.191Z",
   "window": {
-    "startIso": "2026-12-12T20:00:00.000Z",
-    "endIso": "2026-12-13T20:00:00.000Z",
-    "label": "2026-12-13 05:00 〜 2026-12-14 05:00 JST",
-    "dateLabel": "2026-12-14"
+    "startIso": "2026-12-13T20:00:00.000Z",
+    "endIso": "2026-12-14T20:00:00.000Z",
+    "label": "2026-12-14 05:00 〜 2026-12-15 05:00 JST",
+    "dateLabel": "2026-12-15"
   },
   "summary": null,
   "counts": {
-    "total": 123,
+    "total": 221,
     "stars3": 0,
     "stars2": 0,
     "stars1": 0,
-    "unjudged": 123
+    "unjudged": 221
   },
   "items": [
     {
-      "id": "4105b0640d052863",
-      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
-      "source": "Tom's Hardware",
+      "id": "9293bce2fc728941",
+      "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T14:25:00.000Z",
+      "publishedAt": "2026-12-14T18:25:43.000Z",
       "stars": null,
       "reason": null,
-      "score": 7,
+      "score": 9,
       "groups": [
         "AI・生成AI",
-        "新製品・発表"
+        "新製品・発表",
+        "スマホ・PC本体"
       ]
     },
     {
-      "id": "b7488277ed62859f",
-      "title": "「Google Pixel Watch 5（41mm）」がAmazonで最大13％オフの5万円台に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news006.html",
-      "source": "ITmedia Mobile",
+      "id": "bcc9341a5dc892ad",
+      "title": "[石川温の「スマホ業界 Watch」]アップル初のスマートディスプレイ「HomeView」が日本語対応、他社AI開放で見えた新たな可能性",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2164130.html",
+      "source": "ケータイ Watch",
       "region": "国内",
-      "publishedAt": "2026-12-13T01:00:00.000Z",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 9,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表",
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "2b4cfc2bdcf60c7d",
+      "title": "グーグル、Gemini内蔵メガネを米韓で発売。一部機能が特定機種限定であることが判明",
+      "url": "https://smhn.info/202612-google-intelligent-eyewear-on-sale-us-korea",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-14T13:58:23.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 8,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "14408196ff711647",
+      "title": "マウス、GeForce RTX 5070搭載で約1.68kgの16型薄型軽量ノート",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164520.html",
+      "source": "PC Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T09:17:38.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 8,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "6a33f0f51f5bce05",
+      "title": "マウス、Core Ultra 9＋RTX 5070を搭載したクリエイター向け16型ノート",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news067.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:26:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 8,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "538d0513ffaef266",
+      "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+      "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:33:08.000Z",
       "stars": null,
       "reason": null,
       "score": 7,
@@ -48,12 +113,12 @@
       ]
     },
     {
-      "id": "ef60bdbf79e01c94",
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "source": "ITmedia NEWS",
-      "region": "国内",
-      "publishedAt": "2026-12-12T22:57:07.000Z",
+      "id": "19d590893a5d3aa6",
+      "title": "Apple shares 10 things to try with Siri AI after updating to iOS 27.3",
+      "url": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:51:20.000Z",
       "stars": null,
       "reason": null,
       "score": 7,
@@ -63,12 +128,149 @@
       ]
     },
     {
-      "id": "ed6c2add91706044",
-      "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
-      "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
+      "id": "a143445f674dfe79",
+      "title": "iOS 27.3 is out, and some of its most useful changes are easy to miss",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
       "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-12T21:33:21.000Z",
+      "publishedAt": "2026-12-14T18:14:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "d6d1ce21917fe646",
+      "title": "Claude has a clever new trick for your iPhone Home Screen",
+      "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:58:12.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "03b6ce72e8896d25",
+      "title": "来年のiPhoneは過去最多。6機種せいぞろい？",
+      "url": "https://smhn.info/202612-gurman-2027-apple-roadmap-six-iphones-iphone-20-pro",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:44:55.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表",
+        "スマホ・PC本体",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "ab2dd2b1a97ff520",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "490d95077a6dd111",
+      "title": "AIに相談して音をカスタムする時代に!? Westone復活、伝説のヘッドフォン開発者も来日。ポタフェス佐々木的注目展示",
+      "url": "https://av.watch.impress.co.jp/docs/topic/2164346.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-13T23:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "0d903d6e5a7906b1",
+      "title": "9to5Mac Overtime 094: A proof of concept",
+      "url": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-13T21:41:36.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 7,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "5f3a943a5ae3565c",
+      "title": "Apple’s iOS 27.3 update gives Siri more powers and your Health app a makeover",
+      "url": "https://www.digitaltrends.com/phones/ios-27-3-update-new-features-siri-health-app/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:54:51.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "1d9738a57e87bd4a",
+      "title": "OpenAI reveals Skydive, a new tool to let ChatGPT control your computer faster than a human",
+      "url": "https://www.digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:44:38.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "5ba47e2d933d54f8",
+      "title": "'Agents work at machine speed, so safeguards must be in place before anything goes wrong': HP tells us why agentic AI is the most urgent security gap facing businesses today",
+      "url": "https://www.techradar.com/pro/security/agents-work-at-machine-speed-so-safeguards-must-be-in-place-before-anything-goes-wrong-hp-tells-us-why-agentic-ai-is-the-most-urgent-security-gap-facing-businesses-today",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:25:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "制度・プライバシー"
+      ]
+    },
+    {
+      "id": "c974038e000f7450",
+      "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
+      "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:11:00.000Z",
       "stars": null,
       "reason": null,
       "score": 6,
@@ -78,169 +280,178 @@
       ]
     },
     {
-      "id": "009ee34a540fc704",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch",
+      "id": "915b17b951628a32",
+      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+      "url": "https://spectrum.ieee.org/tryengineering-at-20",
+      "source": "IEEE Spectrum",
       "region": "海外",
-      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "publishedAt": "2026-12-14T19:00:01.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
-        "AI・生成AI"
+        "AI・生成AI",
+        "新製品・発表"
       ]
     },
     {
-      "id": "0b6d8e46795b5c47",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "source": "TechCrunch",
+      "id": "9a09e042a8a34060",
+      "title": "This Android Auto user figured out how to play GTA 6 on their car’s display",
+      "url": "https://www.androidauthority.com/gta-6-stream-to-android-auto-3746254/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T17:05:00.000Z",
+      "publishedAt": "2026-12-14T18:48:09.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
-        "AI・生成AI"
+        "新製品・発表",
+        "スマホ・PC本体"
       ]
     },
     {
-      "id": "bde52881592af84c",
-      "title": "Ex-OpenAI and Anthropic researchers join forces to push for stricter AI regulation",
-      "url": "https://www.digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation/",
-      "source": "Digital Trends",
+      "id": "1360db589b72e170",
+      "title": "iPhone Handoff now rolling out on Verizon for $10 per month",
+      "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T16:34:05.000Z",
+      "publishedAt": "2026-12-14T18:29:50.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "68b2584e374dcb29",
+      "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:23:09.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
       "groups": [
         "AI・生成AI",
         "制度・プライバシー"
       ]
     },
     {
-      "id": "20e7485230e4f27f",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "id": "bf28bff3806a8d0f",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
       "source": "TechCrunch",
       "region": "海外",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "publishedAt": "2026-12-14T16:38:52.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
-        "AI・生成AI"
+        "AI・生成AI",
+        "制度・プライバシー"
       ]
     },
     {
-      "id": "f2e9e39f31643ee3",
-      "title": "Apple’s iPhone 18 may finally be on track to launch alongside the 18e and Air 2 next spring",
-      "url": "https://www.digitaltrends.com/phones/iphone-18-18e-air-2-spring-launch/",
-      "source": "Digital Trends",
+      "id": "ab3a0da06ce71ecd",
+      "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T15:35:31.000Z",
+      "publishedAt": "2026-12-14T16:34:59.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "9e36e3e961f9374e",
+      "title": "NHK ONE、紅白生放送中でも見たい歌唱シーンへ即座に移動可能に 「チャプター機能」追加",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news081.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:21:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
       "groups": [
         "新製品・発表",
         "スマホ・PC本体"
       ]
     },
     {
-      "id": "490a4f1813c743f4",
-      "title": "[スタパ齋藤の「スタパトロニクスMobile」]Midjourneyの著しい親日化で、凄いのが生成される件!!!",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2163282.html",
-      "source": "ケータイ Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "19c6a327d78a4daf",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "f5cac8da84c75912",
-      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "id": "871b1f9ca0d28e32",
+      "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
       "source": "Tom's Hardware",
       "region": "海外",
-      "publishedAt": "2026-12-13T12:05:00.000Z",
+      "publishedAt": "2026-12-14T12:18:07.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
-        "AI・生成AI"
+        "AI・生成AI",
+        "制度・プライバシー"
       ]
     },
     {
-      "id": "719d57edb44b3d20",
-      "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T11:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "47a73a965292b9dc",
-      "title": "Can AI write a more convincing Christmas card than it could a year ago?",
-      "url": "https://www.techradar.com/ai-platforms-assistants/can-ai-write-a-more-convincing-christmas-card-than-it-could-a-year-ago-i-put-chatgpt-claude-gemini-perplexity-and-grok-to-the-test",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T09:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 5,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "397895ab035568c1",
-      "title": "【追記】不可解。Google Pixel「Android 17 QPR3 Beta 5.1」リリース",
-      "url": "https://jetstream.blog/2026/12/13/google-pixel-android-17-qpr3-beta-5-1-release/",
-      "source": "Jetstream BLOG",
+      "id": "028799ea46079bee",
+      "title": "Windows 11定例外パッチ、Bluetoothで通話できなくなる不具合を修正",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164609.html",
+      "source": "PC Watch",
       "region": "国内",
-      "publishedAt": "2026-12-13T02:32:10.000Z",
+      "publishedAt": "2026-12-14T07:28:19.000Z",
       "stars": null,
       "reason": null,
-      "score": 5,
+      "score": 6,
       "groups": [
         "新製品・発表",
         "スマホ・PC本体"
       ]
     },
     {
-      "id": "207342e30c4c1922",
-      "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html",
+      "id": "09722881dcabba16",
+      "title": "GMO、今度は「お名前.com」レンサバ全停止。",
+      "url": "https://smhn.info/202612-onamae-rental-server-all-servers-stopped-unauthorized-access",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-14T05:56:28.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "AI・生成AI",
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "6e2cbdbcafe35c74",
+      "title": "ASRock、デュアルモードを搭載したウルトラワイド34型湾曲ゲーミング液晶ディスプレイなど3製品",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news050.html",
       "source": "ITmedia PC USER",
       "region": "国内",
-      "publishedAt": "2026-12-12T21:00:00.000Z",
+      "publishedAt": "2026-12-14T02:26:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 6,
+      "groups": [
+        "新製品・発表",
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "359b4009f9ec8ec6",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:32:28.000Z",
       "stars": null,
       "reason": null,
       "score": 5,
@@ -249,12 +460,12 @@
       ]
     },
     {
-      "id": "e9e9a8a9f8351e11",
-      "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
-      "source": "Tom's Hardware",
+      "id": "6672cd2dc0b690d4",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
       "region": "海外",
-      "publishedAt": "2026-12-12T20:05:00.000Z",
+      "publishedAt": "2026-12-14T19:13:47.000Z",
       "stars": null,
       "reason": null,
       "score": 5,
@@ -263,322 +474,382 @@
       ]
     },
     {
-      "id": "4ff1ac6e9f49d909",
-      "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
-      "url": "https://www.digitaltrends.com/computing/claude-secretly-overruled-a-human-and-anthropics-safety-systems-never-noticed/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-13T18:52:08.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "AI・生成AI"
-      ]
-    },
-    {
-      "id": "3d2a0b1e644eb286",
-      "title": "Huawei launches EMUI 16 beta program testing",
-      "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-13T18:31:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "acd1f018078a89f4",
-      "title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
-      "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-13T16:01:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "becc1d322f93170f",
-      "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
-      "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:53:09.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "72aca044f65f7a13",
-      "title": "iOS 28 could revamp iPhone multitasking, per report",
-      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:25:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "7229e713faa99d99",
-      "title": "[みんなのケータイ]1年ぶりに寒いソウルで行列！ グーグル×サムスン×ジェントルモンスターのスマートグラスを購入",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164191.html",
-      "source": "ケータイ Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "87c00182cc98529b",
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "933e66d723093357",
-      "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
-      "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T14:55:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "027d9323e266906a",
-      "title": "Why I’m returning the hottest cameras of the year",
-      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-13T14:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "711eec6531891978",
-      "title": "Huawei Pura X Max camera samples: A walk through Istanbul",
-      "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
-      "source": "GSMArena",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:37:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "57dde8f333b15b75",
-      "title": "I tested the iPhone 18 Pro Max’s 60W charging, and Google’s Pixel looks embarrassingly slow",
-      "url": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+      "id": "9461941e72030d74",
+      "title": "Google takes on ChatGPT Dots and Claude Duet with its free Gemini Agent",
+      "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
       "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T12:00:38.000Z",
+      "publishedAt": "2026-12-14T19:12:40.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
       "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "6bb8b5342667bf14",
+      "title": "Gemini Live can now keep working on tasks you’ve assigned after you put your phone away",
+      "url": "https://www.androidauthority.com/gemini-live-agentic-3746274/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:08:03.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "a5505109c9ddcdcf",
+      "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+      "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+      "source": "Engadget",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:00:11.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "a88f38f77d6d1d53",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "2cac44861c60772a",
+      "title": "'I believe that the economy is undergoing a structural change': Using AI instead of hiring human graduates could be costing the US billions every year",
+      "url": "https://www.techradar.com/pro/i-believe-that-the-economy-is-undergoing-a-structural-change-using-ai-instead-of-hiring-human-graduates-could-be-costing-the-us-billions-every-year",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "98eb68bbe6b63fa9",
+      "title": "Black Sharkのゲーミングタブレット、直ちに使用停止を。OSにマルウェア導入機能が発見されたため",
+      "url": "https://smhn.info/202612-nicter-black-shark-gaming-tablet-bsg1-malware",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-14T17:06:46.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "新製品・発表",
         "スマホ・PC本体"
       ]
     },
     {
-      "id": "ac973f7f9b22022d",
-      "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
-      "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+      "id": "a80b73a18b064ca0",
+      "title": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:01:44.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "159b9c9c724dd41e",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "b9eb9198d5406156",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "d3ac9fa59f3c6976",
+      "title": "Google adds speed controls to Gemini voice settings",
+      "url": "https://www.androidauthority.com/google-gemini-voice-speed-control-3746185/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T16:24:59.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "9d600de4df5be282",
+      "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
       "source": "Tom's Hardware",
       "region": "海外",
-      "publishedAt": "2026-12-13T11:35:00.000Z",
+      "publishedAt": "2026-12-14T15:37:18.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "d159efe47ae92b1d",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-13T11:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
+      "score": 5,
       "groups": [
         "AI・生成AI"
       ]
     },
     {
-      "id": "534cdd6df6207b5c",
-      "title": "Google Search Live stops making you memorize every spoken step with new visual responses",
-      "url": "https://www.digitaltrends.com/computing/google-search-live-stops-making-you-memorize-every-spoken-step-with-new-visual-responses/",
-      "source": "Digital Trends",
+      "id": "345ffd7e8d24b23b",
+      "title": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million",
+      "url": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers",
+      "source": "Tom's Hardware",
       "region": "海外",
-      "publishedAt": "2026-12-13T07:09:10.000Z",
+      "publishedAt": "2026-12-14T14:47:31.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
       "groups": [
         "AI・生成AI"
       ]
     },
     {
-      "id": "ee46dbcdcfd6c68a",
-      "title": "Gemini adds 7 new Connected Apps, plus a promise to read your Apple Health",
-      "url": "https://www.digitaltrends.com/computing/gemini-will-soon-dig-through-your-apple-health-data-to-give-you-fitness-insights/",
-      "source": "Digital Trends",
+      "id": "294380846c7f4a2b",
+      "title": "John Ternus highlights two things he uses Siri AI for",
+      "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T06:23:49.000Z",
+      "publishedAt": "2026-12-14T14:41:32.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
       "groups": [
         "AI・生成AI"
       ]
     },
     {
-      "id": "eb817651870134b3",
-      "title": "Galaxy S27 Ultra’s privacy display could stop turning your screen into a dim mess",
-      "url": "https://www.digitaltrends.com/phones/galaxy-s27-ultras-privacy-display-could-stop-turning-your-screen-into-a-dim-mess/",
-      "source": "Digital Trends",
+      "id": "2966607c2f23f8d4",
+      "title": "Gurman: Apple is kicking off 2027 with new entry-level iPhones, base iPad and updated MacBook Air and Neo models",
+      "url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php",
+      "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-13T05:15:18.000Z",
+      "publishedAt": "2026-12-14T12:19:02.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "03642c64bef09cea",
+      "title": "一部デバイスでWindows 11の「12月のセキュリティ更新」を適用できない可能性 「10月のプレビュー更新」が原因か？",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news080.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
       "groups": [
         "スマホ・PC本体",
         "制度・プライバシー"
       ]
     },
     {
-      "id": "32ba7b58e3a7048a",
-      "title": "楽天モバイル「30GB/月」が6カ月～1年無料に 楽天グループ第30期株主優待の注意点を整理",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news008.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-13T04:15:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "7c9e302d1625cd96",
-      "title": "Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works",
-      "url": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php",
-      "source": "GSMArena",
+      "id": "0b5f1f9de55c9a96",
+      "title": "What are ChatGPT Dots, and how do you actually use them?",
+      "url": "https://www.androidauthority.com/chatgpt-dots-explained-3746009/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T03:01:02.000Z",
+      "publishedAt": "2026-12-14T11:00:34.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
       "groups": [
-        "スマホ・PC本体"
+        "AI・生成AI"
       ]
     },
     {
-      "id": "c636e38ea6ff881f",
-      "title": "「INFOBAR ZERO」の購入をためらう理由 予備回線に最適でも「日常で使いこなしたい」本音",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html",
-      "source": "ITmedia Mobile",
+      "id": "611d8be2818f00ac",
+      "title": "Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164712.html",
+      "source": "PC Watch",
       "region": "国内",
-      "publishedAt": "2026-12-13T01:00:00.000Z",
+      "publishedAt": "2026-12-14T10:14:25.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
       "groups": [
-        "新製品・発表"
+        "AI・生成AI"
       ]
     },
     {
-      "id": "54e5d9169ce853e6",
-      "title": "いつの間に。Android 17検証機能「Android OS の確認」展開",
-      "url": "https://jetstream.blog/2026/12/13/android-17-android-os-verification-rollout/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-13T00:01:44.000Z",
+      "id": "88907c7012c3a1b1",
+      "title": "Gemini Live now lets you type and talk in the same chat",
+      "url": "https://www.androidauthority.com/gemini-live-type-and-chat-3745988/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T09:56:22.000Z",
       "stars": null,
       "reason": null,
-      "score": 4,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "bb65c8d5489eadc5",
+      "title": "Windows 11に臨時更新 Bluetoothヘッドセットの不具合で",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news062.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T04:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
       "groups": [
         "スマホ・PC本体",
         "制度・プライバシー"
       ]
     },
     {
-      "id": "55430d3ae87cd717",
-      "title": "NTTら、福島県只見町で「IOWN」を活用した遠隔診療の実証を開始",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163760.html",
-      "source": "ケータイ Watch",
+      "id": "10e4e1452aa0ae7b",
+      "title": "AIとの付き合い方を学ぶ「サイエンスカフェ」 専門家が講演、大阪科学技術センターで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003996/",
+      "source": "ITmedia NEWS",
       "region": "国内",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "publishedAt": "2026-12-14T03:15:19.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "e5e0c1353095225d",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T02:31:32.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "716d029b2be97f28",
+      "title": "国の研究開発支援を受けたAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T01:25:16.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "7eddf0bfd5c15366",
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-13T22:52:31.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "3f826322550d3f3d",
+      "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-13T22:24:54.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 5,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "5febaa2bef7e8a8a",
+      "title": "ChatGPT is combining Chat and Work so you won’t need to switch tabs anymore",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:29:21.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
       "groups": [
-        "新製品・発表"
+        "AI・生成AI"
       ]
     },
     {
-      "id": "bb04389ffff2b7a8",
-      "title": "Android Auto's new redesign is available in a limited beta",
-      "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
+      "id": "697a92ae98a4c11f",
+      "title": "[UPDATE] Apple delays Siri Recap and Live Rewind after reports of Apple Watch overhearing a little too much",
+      "url": "https://www.digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much/",
+      "source": "Digital Trends",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:21:40.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表",
+        "制度・プライバシー"
+      ]
+    },
+    {
+      "id": "5bfc71cfa4042bc1",
+      "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal",
+      "url": "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php",
       "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-12T22:02:02.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 4,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "736f4b570d83f5f7",
-      "title": "サンワサプライ、3つの形状の電源タップ発売 1280円",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163336.html",
-      "source": "ケータイ Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-12T21:00:00.000Z",
+      "publishedAt": "2026-12-14T19:12:02.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -587,12 +858,26 @@
       ]
     },
     {
-      "id": "6ab60cb938f3662e",
-      "title": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware",
-      "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
+      "id": "a5e96ffef90aefd9",
+      "title": "Apple releases macOS 27.3 Golden Gate, here’s everything new",
+      "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/",
       "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-12T20:01:40.000Z",
+      "publishedAt": "2026-12-14T18:18:46.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "170d0ea8ab56b529",
+      "title": "Android Auto’s big redesign has a treat for music lovers: Dolby Atmos",
+      "url": "https://www.androidauthority.com/android-auto-dolby-atmos-3746240/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:16:31.000Z",
       "stars": null,
       "reason": null,
       "score": 4,
@@ -601,54 +886,742 @@
       ]
     },
     {
-      "id": "2d90e5c698047399",
-      "title": "Apple is apparently rethinking how you multi-task with macOS and iOS 28 next year.",
-      "url": "https://www.digitaltrends.com/computing/apple-is-apparently-rethinking-how-you-multi-task-with-macos-and-ios-28-next-year/",
-      "source": "Digital Trends",
+      "id": "bcb1e0bf3ef2fba7",
+      "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+      "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T16:18:25.000Z",
+      "publishedAt": "2026-12-14T18:15:51.000Z",
       "stars": null,
       "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "2feece01c125c3d7",
-      "title": "Apple is eyeing a record number of new products for launch next year",
-      "url": "https://www.digitaltrends.com/computing/apple-is-eyeing-a-record-number-of-new-products-for-launch-next-year/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-13T16:01:34.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
+      "score": 4,
       "groups": [
         "新製品・発表"
       ]
     },
     {
-      "id": "1f20cd377aa0ae99",
-      "title": "EPOMAKER HE75 V2 TMR review: A wireless gaming keyboard with a few loud opinions, and I quite like it",
-      "url": "https://www.digitaltrends.com/computing/epomaker-he75-v2-tmr-review/",
-      "source": "Digital Trends",
+      "id": "b901bfc11ede2772",
+      "title": "Apple releases iPadOS 27.3, here’s everything new for iPad",
+      "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "publishedAt": "2026-12-14T18:13:12.000Z",
       "stars": null,
       "reason": null,
-      "score": 3,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "cbf4fe65c60c3b2f",
+      "title": "The Sonos app alternative with a front surround home theater option is available on the Google Play Store",
+      "url": "https://www.techradar.com/audio/multi-room/the-sonos-app-alternative-with-a-front-surround-home-theater-option-is-available-on-the-google-play-store-sonify-is-officially-out-no-beta-installation-required",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:10:05.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "824c239be43224eb",
+      "title": "Firefox makes it easier to switch from Arc before next week’s shutdown",
+      "url": "https://9to5mac.com/2026/12/14/firefox-makes-it-easier-to-switch-from-arc-before-next-weeks-shutdown/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:37:39.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "117662aa90f1a213",
+      "title": "Samsung's 2TB 9100 Pro SSD gets a jaw-dropping $300 price cut",
+      "url": "https://www.techradar.com/pro/i-couldnt-believe-my-eyes-when-i-spotted-this-deal-samsungs-superfast-2tb-9100-pro-ssd-is-usd300-off",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:31:03.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
       "groups": [
         "実務で使える周辺機器"
       ]
     },
     {
-      "id": "06c132125658aa77",
-      "title": "Google ストア「Google Pixel Tag（4-Pack）」年始お届け予定に",
-      "url": "https://jetstream.blog/2026/12/13/google-store-google-pixel-tag-4-pack-new-year-delivery-20261213/",
-      "source": "Jetstream BLOG",
+      "id": "77921cb5c7b3b91b",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:01:57.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "58f95757249f080f",
+      "title": "iOS 28 could include improved multitasking — here are 5 other Android features I want Apple to steal",
+      "url": "https://www.techradar.com/phones/ios/ios-28-tipped-to-bring-ipad-style-multitasking-to-your-iphone-here-are-5-other-android-features-i-want-apple-to-steal",
+      "source": "TechRadar",
+      "region": "海外",
+      "publishedAt": "2026-12-14T16:53:56.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "b8a9f2a221d21f90",
+      "title": "Motorola CES teaser drops a major clue about the Razr Flex 27 name",
+      "url": "https://www.androidauthority.com/motorola-razr-flex-ces-teaser-3746228/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T16:45:49.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "d98dc826a7eaee61",
+      "title": "Two new MacBooks will launch early next year, here’s what’s coming",
+      "url": "https://9to5mac.com/2026/12/14/two-new-macbooks-will-launch-early-next-year-heres-whats-coming/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T16:13:01.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "75a760068a16ce0d",
+      "title": "iOS 27.3 upgrades Apple Music in two ways, here’s what’s new",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-upgrades-apple-music-in-two-ways-heres-whats-new/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T16:02:49.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "43f5bd1e89d262c5",
+      "title": "「au PAY カード」、申込審査の結果通知に遅れ",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164731.html",
+      "source": "ケータイ Watch",
       "region": "国内",
-      "publishedAt": "2026-12-13T13:48:45.000Z",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "a0aff70356d7b06a",
+      "title": "Galaxy Z Flex？サムスン、スライド式スマホの商標出願",
+      "url": "https://smhn.info/202612-samsung-z-flex-trademark-slidable-galaxy",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-14T14:58:50.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "3af7ef428cf2cd9f",
+      "title": "Android 18 Beta 1 makes it clearer which apps cannot see your precise location",
+      "url": "https://www.androidauthority.com/android-18-beta-1-approximate-location-apps-apk-teardown-3746196/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:54:12.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "ce110eccddb9fd43",
+      "title": "Samsung Galaxy Watch 9 drops to a record-low $369.99",
+      "url": "https://www.androidauthority.com/samsung-galaxy-watch-9-deal-3746189/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:32:14.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "e014b939f377a409",
+      "title": "Android Auto’s redesign is already breaking unofficial video apps like Xtream Player",
+      "url": "https://www.androidauthority.com/android-auto-redesign-toolbar-breaks-xtream-player-3746128/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:02:56.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "928e938d6095c422",
+      "title": "Android 18 Beta 1’s code turns on quantum-resistant encryption for app connections by default",
+      "url": "https://www.androidauthority.com/android-18-beta-1-quantum-resistant-encryption-apps-apk-teardown-3746149/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:02:46.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "bc6d37bd82f19284",
+      "title": "Apple to release three new MacBook Pro models next year, per report",
+      "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T13:50:13.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "93e8f99f5050ef09",
+      "title": "西武・そごうが電子マネー「nanaco」の取扱いを2027年5月末で終了 決済とチャージが利用不可に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news082.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-14T13:43:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "1269c3f25ced32a4",
+      "title": "Apple’s UK campus lit up with customer baubles – still time to submit yours",
+      "url": "https://9to5mac.com/2026/12/14/apples-uk-campus-lit-up-with-customer-baubles-still-time-to-submit-yours/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T13:24:34.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "c40fc7ffbe429234",
+      "title": "Hackintosh running macOS 27 natively on a Lenovo laptop with Snapdragon chip",
+      "url": "https://9to5mac.com/2026/12/14/hackintosh-running-macos-27-natively-on-a-lenovo-laptop-with-snapdragon-chip/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:58:17.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "be02871b3a6c29c2",
+      "title": "iOS 28 could help the iPhone Duo close the multitasking gap with the Galaxy Z Fold 8",
+      "url": "https://www.androidauthority.com/ios-28-iphone-duo-multitasking-upgrade-3746084/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:30:16.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "88aeed67fd66da15",
+      "title": "Someone got macOS running on a OnePlus Pad 3, and it makes the MacBook Neo look pricey",
+      "url": "https://www.androidauthority.com/oneplus-pad-3-android-tablet-macos-3746071/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:28:54.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "516ceb305e86d03c",
+      "title": "scrcpy 5.1 fixes apps not opening in Android 17 desktop mode",
+      "url": "https://www.androidauthority.com/scrcpy-5-1-android-17-virtual-display-app-fix-3746114/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:06:01.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "5a02d11c1a72a56b",
+      "title": "Watch the iPhone Duo hit a million folds, screen still looking & feeling like new",
+      "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:04:51.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "ecfcd031478b0f56",
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "a571d9651ff4f71b",
+      "title": "Apple HomeView vs Google Nest Hub: An Android user’s verdict after weeks of use",
+      "url": "https://www.androidauthority.com/apple-homeview-vs-nest-hub-3744941/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:30:05.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "180aeb9cd4492b56",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "fa141a05fb8230e7",
+      "title": "Realme 17 Ultra design and color options revealed",
+      "url": "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:17:01.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "83ac04e3e3a165c5",
+      "title": "Google is building a way to run Android apps on a Mac without an emulator, and you can try it now",
+      "url": "https://www.androidauthority.com/apksim-run-android-apps-on-mac-without-emulator-3746024/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:45:18.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "899df74f0c788b89",
+      "title": "ヨドバシカメラに不正アクセス、メールアドレス1000万件超が外部流出",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164716.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T10:42:33.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "701fbac8dfe05615",
+      "title": "Samsung’s mysterious ‘Z Flex’ trademark could point to its first rollable Galaxy phone",
+      "url": "https://www.androidauthority.com/samsung-galaxy-z-flex-trademark-3746043/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:27:59.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "3af987241e4899e7",
+      "title": "Google is weighing automatic theme switching for Android Auto, and most readers want it",
+      "url": "https://www.androidauthority.com/android-auto-light-mode-poll-results-3746012/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:00:26.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "a6d3e4fa6b4f6878",
+      "title": "How I’m preparing my Android Auto setup for a 2,500-mile road trip",
+      "url": "https://www.androidauthority.com/how-to-setup-android-auto-road-trip-3744489/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:00:07.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "78ed4ca1fb271b9b",
+      "title": "ディズニープラス、佐藤龍我主演ドラマ「8月31日のロングサマー」を1月から独占配信 新キャストも発表",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164705.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T09:57:14.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "6d5cffaca7006753",
+      "title": "OnePlus Turbo 7 series is going official later this week",
+      "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-14T09:12:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "05b22e0ce5c328e5",
+      "title": "モバイルICOCAの「見せるモバイル定期券」は2027年3月13日から JR東海エリア向けの「TOICAモデル」でも利用可能",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news076.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "553c1105a7e5a1d3",
+      "title": "「機動戦士ガンダム SEED FREEDOM ZERO」IMAX上映決定。1月15日公開",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164681.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "faa3a1bdad63ae62",
+      "title": "JDS Labs、USB-C給電の据え置きDAC「ATOM-DAC2Plus」",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164631.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "0a4b9a0e0b3ffdfb",
+      "title": "ナカバヤシ、レトロデザインを採用した小型トイカメラ",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news068.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:31:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "8fd7ec7bfeda5acc",
+      "title": "ハイエンドGPUの排熱対策に――200mmファン2基搭載のPCケース「Torrent 2」シリーズが店頭に",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news057.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "実務で使える周辺機器"
+      ]
+    },
+    {
+      "id": "2248e87ee1b707ce",
+      "title": "さだまさしが紅白出場。特別企画で「北の国から」主題歌",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164575.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "02e6f0380a14b1c1",
+      "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:16:05.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "28e5143e782c940d",
+      "title": "ナカバヤシ、動画も撮れるLEDライト付きトイカメラ。モニタが跳ね上がる“自撮り向け”も",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164503.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "044eddb9022ca5f4",
+      "title": "NUARL、聴覚補正システムを備えたハイエンド仕様の完全ワイヤレスイヤフォン",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news063.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T04:58:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "70c66e4cfde08541",
+      "title": "トップウイング、送受信回路を分離した光絶縁LANアクセサリ。5.5万円",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164494.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:40:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "c66e30d935d09977",
+      "title": "思わず買ってしまった「Xbox Nano コントローラー」 ポータブルPCやスマホで“どこでもゲーム”にピッタリ",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news052.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "dc5cb9a62ed96cc8",
+      "title": "MINIX、12世代Core i5を搭載したミニデスクトップ 4画面出力も利用可能",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news055.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:20:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "1235160fdf4ef0c5",
+      "title": "「スマートカメラで撮った映像は当社が利用可能」極端すぎる利用規約、批判を受け撤回【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2164427.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T01:55:06.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "8df13bf7776cdc3e",
+      "title": "ネットにつながらない新「INFOBAR」誰が買っている？ 「想定以上の予約」の背景、KDDIに聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003967/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-13T22:09:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "db625049d2454db2",
+      "title": "Inventor rides DIY electric hoverboard over city and through river canyons",
+      "url": "https://newatlas.com/engineering/inventor-marvel-hoverboard-china-song-xingyu/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-13T22:03:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "AI・生成AI"
+      ]
+    },
+    {
+      "id": "4231b3ab6454c122",
+      "title": "ANA、「不正アクセスの試み」で会員サービス停止 チェックインや予約は「ログアウトしてから」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003983/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-13T21:47:49.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "6257930fef9a6357",
+      "title": "Windows 11に“動く壁紙”がやってくる？ 新壁紙コレクションの裏で進むテストの中身",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news037.html",
+      "source": "ITmedia PC USER",
+      "region": "国内",
+      "publishedAt": "2026-12-13T21:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 4,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "505a27b0e024d9af",
+      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+      "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:32:41.000Z",
       "stars": null,
       "reason": null,
       "score": 3,
@@ -657,12 +1630,117 @@
       ]
     },
     {
-      "id": "e42ded579be08470",
-      "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?",
-      "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+      "id": "5b7017a2988cb9bf",
+      "title": "Samsung reportedly moves HBM4E mass production up to March",
+      "url": "https://www.gsmarena.com/samsung_reportedly_moves_hbm4e_mass_production_up_to_march-news-75906.php",
       "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-13T11:02:02.000Z",
+      "publishedAt": "2026-12-14T16:31:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "新製品・発表",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "291c85df4ae3fb69",
+      "title": "[みんなのケータイ]2台買っても1つ分しかもらえなかったGalaxyの予約購入キャンペーン",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164243.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "fb08e4a6f3af95e1",
+      "title": "ソフトバンク年末セール、Pixel 10aがMNPで4万3992円引きの一括6万4728円。iPhone 17 Proも最大4万3872円引き",
+      "url": "https://smhn.info/202612-softbank-year-end-sale-pixel-10a-iphone-17-pro",
+      "source": "すまほん!!",
+      "region": "国内",
+      "publishedAt": "2026-12-14T14:03:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "制度・プライバシー",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "b2341504a135338b",
+      "title": "Galaxy S27 Pro leak reveals how far its cameras could stick out",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-camera-bump-leak-3745969/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T09:10:07.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "スマホ・PC本体",
+        "減点対象（噂・リーク）"
+      ]
+    },
+    {
+      "id": "97222f451f00ccef",
+      "title": "ヨドバシカメラ、顧客のメールアドレス約1043万件が流出。外部サービスとの連携に使用するシステムに不正アクセス",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164597.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:22:48.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "d12f9cc76f8badcd",
+      "title": "GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164487.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:12:28.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "新製品・発表"
+      ]
+    },
+    {
+      "id": "d41378007007487b",
+      "title": "ドコモ、Android XR搭載の「XREAL AURA」を全国のドコモショップで販売開始 ― 一部店舗では体験展示も",
+      "url": "https://orefolder.jp/2026/12/docomo-xreal-aura/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T01:05:13.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 3,
+      "groups": [
+        "スマホ・PC本体"
+      ]
+    },
+    {
+      "id": "130f7aa855bad4a6",
+      "title": "国税庁サイトが3日ぶり再開 「不審な通信」で一時停止、「電子入札システム」は停止続く",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003984/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-13T22:01:58.000Z",
       "stars": null,
       "reason": null,
       "score": 3,
@@ -671,782 +1749,952 @@
       ]
     },
     {
-      "id": "32aeead394eee9bb",
-      "title": "Android Auto’s big redesign is finally rolling out, with a brighter look for your dash",
-      "url": "https://www.digitaltrends.com/cars/android-autos-big-redesign-is-finally-rolling-out-with-a-brighter-look-for-your-dash/",
-      "source": "Digital Trends",
+      "id": "66b0e41cfa8105c4",
+      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "source": "Engadget",
       "region": "海外",
-      "publishedAt": "2026-12-13T07:48:34.000Z",
+      "publishedAt": "2026-12-14T19:51:45.000Z",
       "stars": null,
       "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
+      "score": 2,
+      "groups": []
     },
     {
-      "id": "b8f8cf9d8d6249ec",
-      "title": "EarFun、最大26,980円相当のイヤホンやヘッドホンが入った福袋を12月15日より販売！各500個限定",
-      "url": "https://orefolder.jp/2026/12/earfun-happy-bag-2027/",
-      "source": "OREFOLDER",
-      "region": "国内",
-      "publishedAt": "2026-12-13T07:33:45.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "実務で使える周辺機器"
-      ]
-    },
-    {
-      "id": "91264087f9028e1e",
-      "title": "Google ストア「Pixel 10a」Obsidian 128GB販売再開",
-      "url": "https://jetstream.blog/2026/12/13/google-store-pixel-10a-obsidian-128gb-sales-resumed-20261213/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-13T05:23:22.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "9b4c18fdcb4c6708",
-      "title": "One UI 9.5 seems to be hiding a WhatsApp call recording trick for Galaxy phones",
-      "url": "https://www.digitaltrends.com/phones/one-ui-9-5-seems-to-be-hiding-a-whatsapp-call-recording-trick-for-galaxy-phones/",
-      "source": "Digital Trends",
+      "id": "dfc9151094697d40",
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "source": "Ars Technica Gear & Gadgets",
       "region": "海外",
-      "publishedAt": "2026-12-13T04:21:44.000Z",
+      "publishedAt": "2026-12-14T19:47:27.000Z",
       "stars": null,
       "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
+      "score": 2,
+      "groups": []
     },
     {
-      "id": "26d1e91eb54fe736",
-      "title": "Google Pixel「Now Playing（この曲なに？）」楽曲詳細情報表示へ【アプリ解析】",
-      "url": "https://jetstream.blog/2026/12/13/google-pixel-now-playing-song-details-app-teardown/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-13T03:17:10.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "5bcb1cd978050bc7",
-      "title": "週間スマホ業界ピックアップ – Xiaomi 18発表、OpenAI、GPT-6.3 Astraが登場し前バージョンから大幅改善",
-      "url": "https://orefolder.jp/2026/12/weekly-news-2026-50/",
-      "source": "OREFOLDER",
-      "region": "国内",
-      "publishedAt": "2026-12-13T03:00:24.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "新製品・発表"
-      ]
-    },
-    {
-      "id": "ff3fde05d8b06178",
-      "title": "新機能3つ+α！Android/iOS「SwitchBot」v10.13配信",
-      "url": "https://jetstream.blog/2026/12/13/switchbot-app-v10-13-release/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-13T01:06:07.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 3,
-      "groups": [
-        "スマホ・PC本体"
-      ]
-    },
-    {
-      "id": "708375277e8fac9e",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "id": "0c460222c995beef",
+      "title": "One label is about to change how you shop online",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
       "source": "The Verge",
       "region": "海外",
-      "publishedAt": "2026-12-13T19:43:13.000Z",
+      "publishedAt": "2026-12-14T19:41:50.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "0f2029e1d3de34c5",
-      "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
-      "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T19:22:59.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "6a49e5466e3568f6",
-      "title": "Serve up your perfect Christmas dinner on time every time with this beautiful app",
-      "url": "https://www.techradar.com/computing/websites-apps/serve-up-your-perfect-christmas-dinner-on-time-every-time-with-this-beautiful-app",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T19:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "be12260ae346a4cf",
-      "title": "A subscription-free alternative to Samsung's TV art store is available for Apple TV 4K now",
-      "url": "https://www.techradar.com/televisions/streaming-devices/a-subscription-free-alternative-to-samsungs-the-frame-tv-art-store-is-available-for-any-tv-salon-is-an-apple-tv-4k-app-with-art-from-the-met-and-smithsonian-plus-nasa-imagery-and-more",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T19:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "2a01d3ebdf405e69",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "id": "34a2aa26c8041a24",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "source": "TechCrunch",
       "region": "海外",
-      "publishedAt": "2026-12-13T18:46:34.000Z",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "c2571a4546cfe2df",
-      "title": "How to watch Rams vs 49ers for FREE: live stream NFL Week 14 game",
-      "url": "https://www.techradar.com/entertainment/american-football/watch-rams-vs-49ers-nfl-2026-week-14-game",
-      "source": "TechRadar",
+      "id": "61e10cd6c8b25309",
+      "title": "Why you should avoid pressing your router's reset button instead of the power button",
+      "url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
+      "source": "Engadget",
       "region": "海外",
-      "publishedAt": "2026-12-13T18:25:00.000Z",
+      "publishedAt": "2026-12-14T19:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "2b4517003a5cb440",
-      "title": "How to watch Last to Disappear online for FREE — Stream new Nordic noir show from anywhere",
-      "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-last-to-disappear-online-for-free-stream-new-nordic-noir-show-from-anywhere",
-      "source": "TechRadar",
+      "id": "dacb6311c2bbd471",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch",
       "region": "海外",
-      "publishedAt": "2026-12-13T18:20:55.000Z",
+      "publishedAt": "2026-12-14T19:20:57.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "a489fdd00d066241",
-      "title": "‘It’s physics’ — inside the remarkable technology powering Disney World’s nighttime spectaculars",
-      "url": "https://www.techradar.com/science/engineering/its-physics-inside-the-remarkable-real-time-rendering-technology-disney-world-uses-to-bring-cinderella-castle-to-life",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T18:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "459b29ae6d6ffc5b",
-      "title": "Motorola Edge 70 Plus review: a solid mid-ranger with a curved display",
-      "url": "https://www.techradar.com/phones/motorola-phones/motorola-edge-70-plus-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T18:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "ec25c06debafa7e5",
-      "title": "TEAC has two new turntables with a 'knife-edge' tonearm — pick between direct drive or belt-driven",
-      "url": "https://www.techradar.com/audio/turntables/japanese-hi-fi-great-teac-has-two-new-turntables-with-a-knife-edge-tonearm-you-just-choose-if-you-want-direct-drive-or-belt-driven",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T18:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "ce8671021aad61bc",
-      "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
-      "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T16:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "ab2964e596b012ca",
-      "title": "Samsung Music Studio 7 review: a spacious Dolby Atmos wireless speaker with incredible connectivity",
-      "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/samsung-music-studio-7-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "d2e283d4eb740830",
-      "title": "My favorite albums of 2026",
-      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "c1fcc616b306738c",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:28:44.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "dfdf7c99ccdb58b6",
-      "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "id": "3c0ea6f15414ef0f",
+      "title": "Apple announces new Fitness+ program for GLP-1 users and more",
+      "url": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
       "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T15:24:39.000Z",
+      "publishedAt": "2026-12-14T18:48:51.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "efb6365dd8311700",
-      "title": "[本日の一品]「牛乳パック」の見た目と「物理ノブ」の快感、CMF初スピーカーの意外な実力",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2164168.html",
-      "source": "ケータイ Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "id": "1db1bff02c376647",
+      "title": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
+      "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:19:27.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "a6f36633528822d2",
-      "title": "5 more new 4K Blu-rays from November 2026 to add to your collection",
-      "url": "https://www.techradar.com/televisions/blu-ray/5-more-4k-blu-rays-from-november-2026-to-add-to-your-collection-including-surprising-dolby-atmos-showcases-and-a-trippy-david-bowie-classic",
+      "id": "143f9744a6302842",
+      "title": "tvOS 27.3 available now with these new Apple TV 4K features",
+      "url": "https://9to5mac.com/2026/12/14/tvos-27-3-available-now-with-these-new-apple-tv-4k-features/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:18:13.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "80da7dff31f6e8a5",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:17:53.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "dcd20dffdc69781b",
+      "title": "watchOS 27.3 available now for Apple Watch, here’s what’s new",
+      "url": "https://9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:16:53.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "5046231fd7c172d4",
+      "title": "HomePod 27.3 and visionOS 27.3 now available, here’s what’s new",
+      "url": "https://9to5mac.com/2026/12/14/homepod-27-3-and-visionos-27-3-now-available-heres-whats-new/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:13:44.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "8e53fff90b71bc13",
+      "title": "'The story changes, the method does not': Surfshark analysed the scam concerns of 15 countries - here's which types came out on top",
+      "url": "https://www.techradar.com/computing/cyber-security/the-story-changes-the-method-does-not-surfshark-analysed-the-scam-concerns-of-15-countries-heres-which-types-came-out-on-top",
       "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "publishedAt": "2026-12-14T18:03:08.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "14b2645f6f595f54",
-      "title": "Aptera's solar-powered car finally enters production after 20-year wait",
-      "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/apteras-solar-powered-car-finally-enters-production-after-20-year-wait-ultra-efficient-ev-gives-you-40-miles-of-free-motoring-a-day-from-sunlight-alone",
+      "id": "2062d69f702510dc",
+      "title": "UBTech's new humanoid stars in 'rescue' mission video for trapped miners",
+      "url": "https://www.techradar.com/science/robotics/ubtech-walker-s3-robot-stars-in-cave-rescue-mission-1-7m-tall-humanoid-shown-carrying-stretchers-and-giving-miners-leg-ups-to-safety",
       "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "publishedAt": "2026-12-14T18:00:18.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "c166b67686792e24",
-      "title": "Nuance Audio is using smart glasses as a certified medical device",
-      "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-see-the-growth-of-smart-glasses-as-a-positive-development-smart-glasses-maker-nuance-audios-global-head-on-how-innovation-in-the-space-is-a-good-thing-when-it-is-used-responsibly",
+      "id": "9c9349ea0bb481a4",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "source": "TechCrunch",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:49:03.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "aa2e375bfbdb00a6",
+      "title": "‘That synthetic, technological sensibility is quite persistent’ — how the sounds of SHD Tech, degrading VHS tape loops, and physical deterioration influenced and shaped The Division 2 Echoes of Centra…",
+      "url": "https://www.techradar.com/gaming/that-synthetic-technological-sensibility-is-quite-persistent-how-the-sounds-of-shd-tech-degrading-vhs-tape-loops-and-physical-deterioration-influenced-and-shaped-the-division-2-echoes-of-central-parks-music",
       "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "publishedAt": "2026-12-14T17:41:30.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "497dbe2bbe9b294b",
-      "title": "FAA stats show noise complaints are soaring as drone deliveries expand",
-      "url": "https://www.techradar.com/cameras/drones/i-ran-outside-because-i-thought-it-was-aliens-pulling-up-faa-stats-show-noise-complaints-are-soaring-as-drone-deliveries-roll-out-to-more-regions",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T14:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "4595d51d7b9d8cbc",
-      "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
-      "url": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T14:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "6862b99957ef433d",
-      "title": "Warhammer 40,000: Boltgun II review: a gory good time",
-      "url": "https://www.techradar.com/gaming/warhammer-40-000-boltgun-ii-review",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T14:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "31f1bdfca8129909",
-      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:30:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "49d5c2412f3f02a1",
-      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "a85062ee8b9bab4e",
-      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "74871db22b65639b",
-      "title": "How to watch Sports Personality of the Year 2026 online for free: stream SPOTY from anywhere",
-      "url": "https://www.techradar.com/entertainment/tv-shows/watch-sports-personality-of-the-year-2026-free-spoty",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "dad53527734702ce",
-      "title": "Watch FIFA U-17 World Cup Final 2026 for FREE: Live streams",
-      "url": "https://www.techradar.com/entertainment/football/watch-fifa-u-17-world-cup-final-2026-free",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "d343c8ed072b564e",
-      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
-      "source": "Tom's Hardware",
-      "region": "海外",
-      "publishedAt": "2026-12-13T12:35:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "c4446a1be3343711",
-      "title": "There's a sneaky way to watch Arsenal vs Bournemouth for *FREE*",
-      "url": "https://www.techradar.com/entertainment/football/sneaky-way-to-watch-arsenal-vs-bournemouth-premier-league-2026-27-free",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "f30229df8f68030e",
-      "title": "Tested: How much data does Spotify really use, and 3 ways to cut it",
-      "url": "https://www.androidauthority.com/save-data-on-spotify-3744029/",
+      "id": "81a5feae84767e73",
+      "title": "Sonos Roam 2 drops $40, back to its Black Friday price",
+      "url": "https://www.androidauthority.com/sonos-roam-2-speaker-deal-3746225/",
       "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T10:00:04.000Z",
+      "publishedAt": "2026-12-14T17:32:05.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "092e5817262490e6",
-      "title": "HyperX Cloud Alpha Air review: a super comfortable gaming headset with useful but buggy software",
-      "url": "https://www.techradar.com/gaming/gaming-accessories/hyperx-cloud-alpha-air-review",
+      "id": "3f0efdd8ca1e82f8",
+      "title": "Where data intrusions actually begin — evidence from a year of network traffic",
+      "url": "https://www.techradar.com/pro/security/data-intrusion-network-phishing-comcast-business",
       "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "publishedAt": "2026-12-14T17:31:48.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "df161aacd768c767",
-      "title": "Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026",
-      "url": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
-      "source": "GSMArena",
+      "id": "e07b9f0bca633566",
+      "title": "Stuck on what to buy this Christmas? Smart home gadgets make brilliant, thoughtful gifts — here are my favorite picks, from colorful Govee lights to handy Amazon Echo Dots",
+      "url": "https://www.techradar.com/home/smart-home/stuck-on-what-to-buy-this-christmas-smart-home-gadgets-make-brilliant-thoughtful-gifts-here-are-my-favorite-picks-from-colorful-govee-lights-to-handy-amazon-echo-dots",
+      "source": "TechRadar",
       "region": "海外",
-      "publishedAt": "2026-12-13T05:31:01.000Z",
+      "publishedAt": "2026-12-14T17:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "4c05c6c6b9224c2b",
-      "title": "国税庁のWebサイトが約3日ぶりに復旧 e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
-      "source": "ITmedia Mobile",
+      "id": "4e57319cdeebd66a",
+      "title": "Save $350 on the Roborock Qrevo 2 Pro robot vacuum and mop",
+      "url": "https://www.androidauthority.com/roborock-qrevo-2-pro-deal-3746227/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:25:10.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "dad9571be5dd0dde",
+      "title": "Sony ULT Field 1 speaker is 51% off in Smoke Blue",
+      "url": "https://www.androidauthority.com/sony-ult-field-1-deal-2-3746224/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:19:52.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "e5414a29cac286cb",
+      "title": "UGREEN’s 9-in-1 Steam Deck dock is 30% off on Amazon",
+      "url": "https://www.androidauthority.com/ugreen-steam-deck-dock-deal-3746238/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:02:17.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "17a80c92dee5fb8f",
+      "title": "ローム、小型DACに混載ワイヤーボンディングなど最上位の技術凝縮。「BD34353MWV」を聴いた",
+      "url": "https://av.watch.impress.co.jp/docs/topic/2164342.html",
+      "source": "AV Watch",
       "region": "国内",
-      "publishedAt": "2026-12-13T05:00:00.000Z",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "82f4d187fac78c75",
-      "title": "How to watch India vs Sri Lanka ODI Series 2026: Free Streams, TV Channels, Schedule & Preview",
-      "url": "https://www.techradar.com/entertainment/cricket/how-to-watch-india-vs-sri-lanka-odi-series-2026-free",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T05:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "3ed474fe273dc4b3",
-      "title": "HUAWEI、修理作業費や往復宅配料をキャンペーンで無料に",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2164179.html",
-      "source": "ケータイ Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-13T02:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "4e8705e46c646bb2",
-      "title": "ソフトバンク、イギリスなどで国際ローミングサービスを拡充",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2163641.html",
-      "source": "ケータイ Watch",
-      "region": "国内",
-      "publishedAt": "2026-12-13T01:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "a4d7a2fe04c785ab",
-      "title": "How to watch UFC 335 on Paramount+ — stream Oliveira vs Lopes without a PPV",
-      "url": "https://www.techradar.com/entertainment/sport/how-to-watch-ufc-335-on-paramount-stream-oliveira-vs-lopes-without-a-ppv",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T00:05:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "5877ff70147a7b17",
-      "title": "Quordle hints and answers for Sunday, December 13 (game #1784)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-13-december-2026",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "cb04dfc5aabc8d4b",
-      "title": "NYT Connections hints and answers for Sunday, December 13 (game #1281)",
-      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-13-december-2026",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "8d98a79dca4da2dc",
-      "title": "NYT Strands hints and answers for Sunday, December 13 (game #1015)",
-      "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-13-december-2026",
-      "source": "TechRadar",
-      "region": "海外",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "662590492d7a0986",
-      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
-      "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
+      "id": "e16771605e6a7b51",
+      "title": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
+      "url": "https://www.tomshardware.com/video-games/console-gaming/modder-runs-a-ps2-emulator-inside-gta-6s-in-game-console-gta-vice-city-stories-is-among-the-games-you-can-play-on-jasons-tv",
       "source": "Tom's Hardware",
       "region": "海外",
-      "publishedAt": "2026-12-12T21:05:00.000Z",
+      "publishedAt": "2026-12-14T16:55:07.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "880caf908827f5e2",
-      "title": "スマホのバッテリー容量はついに1万2000mAhを突破 HONORから「WIN RT2」が登場",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news003.html",
-      "source": "ITmedia Mobile",
-      "region": "国内",
-      "publishedAt": "2026-12-12T21:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 2,
-      "groups": []
-    },
-    {
-      "id": "d81532d892fce38b",
-      "title": "How to watch UFC 335: Oliveira vs Lopes live streams, start time, preview, full card",
-      "url": "https://www.techradar.com/entertainment/sport/ufc-335-oliveira-vs-lopes-live-streams",
-      "source": "TechRadar",
+      "id": "3029bb85cd0a582d",
+      "title": "Save $103 on Meta Ray-Ban (Gen 2) Wayfarer smart glasses",
+      "url": "https://www.androidauthority.com/meta-ray-ban-gen-2-wayfarer-deal-3746237/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-12T21:00:00.000Z",
+      "publishedAt": "2026-12-14T16:53:57.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "534a152f98bc5a76",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "id": "8cef7c894020bdc2",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
       "source": "TechCrunch",
       "region": "海外",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "publishedAt": "2026-12-14T16:42:43.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "5088a04a463d8a54",
-      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
-      "url": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
+      "id": "9d0669084366e2ad",
+      "title": "OpenAI teases mysterious Skydive announcement today: ‘Dive in’",
+      "url": "https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in/",
       "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-12T20:30:00.000Z",
+      "publishedAt": "2026-12-14T16:34:58.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "6b13f0f6433e8e64",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "source": "TechCrunch",
+      "id": "8fb4df29b9900dcb",
+      "title": "Soundcore Space One ANC headphones are back at their lowest price",
+      "url": "https://www.androidauthority.com/soundcore-space-one-deal-3746222/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-12T20:00:00.000Z",
+      "publishedAt": "2026-12-14T15:58:33.000Z",
       "stars": null,
       "reason": null,
       "score": 2,
       "groups": []
     },
     {
-      "id": "fafe23525d9a61c6",
-      "title": "Tiny house brings studio apartment comfort to small living",
-      "url": "https://newatlas.com/tiny-houses/nest-mint/",
-      "source": "New Atlas",
+      "id": "17845a2e42e971fd",
+      "title": "Pack this 45W INIU power bank for holiday travel, now 26% off",
+      "url": "https://www.androidauthority.com/iniu-45w-power-bank-deal-3746226/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T18:03:00.000Z",
+      "publishedAt": "2026-12-14T15:55:19.000Z",
       "stars": null,
       "reason": null,
-      "score": 1,
+      "score": 2,
       "groups": []
     },
     {
-      "id": "7661bb62c3937dfb",
-      "title": "Standalone system gives an instant, objective assessment of Parkinson's",
-      "url": "https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/",
-      "source": "New Atlas",
+      "id": "db6c73c6abcdf3f2",
+      "title": "JBL Charge 6 in Red hits a record low, saving you $80",
+      "url": "https://www.androidauthority.com/jbl-charge-6-red-deal-3746223/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T15:03:00.000Z",
+      "publishedAt": "2026-12-14T15:38:18.000Z",
       "stars": null,
       "reason": null,
-      "score": 1,
+      "score": 2,
       "groups": []
     },
     {
-      "id": "69ca8b059095eced",
-      "title": "Cyberattacks strike UK nuclear agency and expose data of over 575,000 airline passengers",
-      "url": "https://www.digitaltrends.com/computing/cyberattacks-strike-uk-nuclear-agency-and-expose-data-of-over-575000-airline-passengers/",
-      "source": "Digital Trends",
+      "id": "95b857007ffe6ee1",
+      "title": "Apple Watch blood oxygen workaround will remain after Supreme Court decision",
+      "url": "https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-13T14:42:03.000Z",
+      "publishedAt": "2026-12-14T15:27:49.000Z",
       "stars": null,
       "reason": null,
-      "score": 1,
+      "score": 2,
       "groups": []
     },
     {
-      "id": "109c21fa0d30e3e5",
-      "title": "HP OmniBook 5 14 review: 11 hours of battery for under $900 is great. I just stumbled over the minor bottlenecks.",
-      "url": "https://www.digitaltrends.com/computing/hp-omnibook-5-14-review/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-13T14:22:23.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "77d923235ed0c235",
-      "title": "Quantum weirdness could generate a kind of antigravity",
-      "url": "https://newatlas.com/physics/quantum-weirdness-antigravity/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-13T13:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "215e2d47cc2c353d",
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "url": "https://www.wired.com/review/rocco-essential-fridge/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-13T12:04:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "086cc5770e16b65b",
-      "title": "Single operator controls a 30+ drone swarm via voice command",
-      "url": "https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-13T12:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "762f2b733f8757c0",
-      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-13T12:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "efbe67b30237de0e",
-      "title": "PayPal brings its buy now, pay later service directly to Apple Pay",
-      "url": "https://www.digitaltrends.com/phones/paypal-buy-now-pay-later-apple-pay/",
-      "source": "Digital Trends",
-      "region": "海外",
-      "publishedAt": "2026-12-13T11:43:12.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "5ece0918ea905e5d",
-      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-      "source": "WIRED",
-      "region": "海外",
-      "publishedAt": "2026-12-13T10:00:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "f45a727d45d02755",
-      "title": "Deals: Pixel 11 phones pair discounts with a free watch or buds, Poco X8 Pro and Pro Max also on sale",
-      "url": "https://www.gsmarena.com/deals_pixel_11_phones_pair_discounts_with_a_free_watch_or_buds_poco_x8_pro_and_pro_max_also_on_sale-news-75879.php",
+      "id": "3fac6f5bd8d39a94",
+      "title": "Motorola Razr 27 has its name confirmed by a new certification",
+      "url": "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php",
       "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-13T08:02:02.000Z",
+      "publishedAt": "2026-12-14T15:27:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "2235f8cdb6eaf3d5",
+      "title": "Shokz OpenFit Pro open-ear earbuds drop to $174.95, matching their record low",
+      "url": "https://www.androidauthority.com/shokz-openfit-pro-deal-3746193/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T15:17:40.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "37d30954e7e0015c",
+      "title": "Apple Watch SE 3 is 28% off, matching its Black Friday low",
+      "url": "https://www.androidauthority.com/apple-watch-se-3-deal-amazon-3746190/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T15:06:04.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "7fc192e04d4b11db",
+      "title": "実は“名無し”の「Suicaのペンギン」 新キャラ「B案」に名前を付けるのはなぜ？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/15/news044.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "310a2a4af5f8005f",
+      "title": "[本日の一品]冬の足元はかかとまで、無印良品の携帯用ルームシューズがとても快適",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163374.html",
+      "source": "ケータイ Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "b9ee4b532ad83b7c",
+      "title": "Sony’s WH-CH720N noise canceling headphones are now 57% off",
+      "url": "https://www.androidauthority.com/sony-wh-ch720n-amazon-deal-3746194/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:49:51.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "d348d476f7f32d4e",
+      "title": "Fire HD 10 is $70 off, its best price since Black Friday",
+      "url": "https://www.androidauthority.com/fire-hd-10-tablet-deal-2-3746191/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:47:10.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "485deb698aa160d0",
+      "title": "Beats Powerbeats Pro 2 are $70 off, back at their lowest price",
+      "url": "https://www.androidauthority.com/beats-powerbeats-pro-2-deal-3746192/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:35:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "308ebf3daebd472a",
+      "title": "Holiday Beats sale: Up to 50% off Studio Pro, Beats 360, Pill, more",
+      "url": "https://9to5mac.com/2026/12/14/holiday-beats-sale-up-to-50-off-studio-pro-beats-360-pill-more/",
+      "source": "9to5Mac",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:34:57.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "7b8ca446b442d52f",
+      "title": "This is what Samsung's rollable/slidable display phone will probably be called",
+      "url": "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-14T14:24:01.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "f3134a50db32ca4e",
+      "title": "Ulefone Armor 35 Pro with a 1.2km laser rangefinder goes on sale from $429.99",
+      "url": "https://www.gsmarena.com/ulefone_armor_35_pro_with_a_12km_laser_rangefinder_goes_on_sale_from_42999-news-75834.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-14T13:21:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "15bfa252e60c1856",
+      "title": "Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32",
+      "url": "https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:50:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "0a19c9117d82adfb",
+      "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
+      "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:26:39.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "6e6ba4c008f8de20",
+      "title": "【AV Watchアクセスランキング】プレステポータル触った、スピルバーグ最新作配信開始、ローランドのステッカー('26年12月7日～13日)",
+      "url": "https://av.watch.impress.co.jp/docs/rank/best/2164680.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "ae70b6e6b4bf2f38",
+      "title": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:35:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "9c8fb819e2d5af9d",
+      "title": "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027",
+      "url": "https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:32:53.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "0701d8d2a0516ff3",
+      "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+      "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "4f453909fa4efeae",
+      "title": "Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs",
+      "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:35:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "7cde1b9e8cd93667",
+      "title": "Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just $649",
+      "url": "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:20:19.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "837e83ed9bcf865c",
+      "title": "Honor Tablet X10 Note to debut soon with a 7.5-inch display, pre-orders go live",
+      "url": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php",
+      "source": "GSMArena",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:16:02.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "18fdd25e18815aa2",
+      "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license",
+      "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:05:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "58a317ae973cb0a7",
+      "title": "ステイサム新作「ビーキーパー2」。吹替・山路「前作以上に“蜂”が大活躍します」",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164666.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T09:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "147e7b0963091f58",
+      "title": "WhatsApp, Instagram, and Facebook are down for thousands of users (Updated: Back up)",
+      "url": "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T09:15:05.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "5b259ad78fcd076f",
+      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？ 同社に聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T08:22:37.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "23eca18f0084fc16",
+      "title": "Microsoft Azureで大規模障害、日本にも影響 ソフトウェア更新に起因する可能性（復旧）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:18:39.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "f1fd06fd46a6887e",
+      "title": "「じゃらんnet」定期メンテ延長、作業中に不審なアクセス リクルート「情報漏えいの有無は調査中」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004001/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T04:40:31.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "e0362a5b7f758f6a",
+      "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T04:31:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "eccf3ab9919767c6",
+      "title": "「アベンジャーズ/ドゥームズデイ」本編映像。初代キャプテンとソーが再会",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164488.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:30:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "c38cc91b495ba762",
+      "title": "GMO系「お名前.com レンタルサーバー」全サーバ停止 サイト表示できず……不正アクセスの可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003995/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:13:17.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "880add4a9779022d",
+      "title": "Netflix「朝のSTARTO」配信開始。大晦日“カウコン”事前番組",
+      "url": "https://av.watch.impress.co.jp/docs/news/2164455.html",
+      "source": "AV Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T02:35:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "bdefb72ae239f86c",
+      "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003993/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-14T02:34:33.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "16dcc3db4397a66c",
+      "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
+      "source": "ITmedia NEWS",
+      "region": "国内",
+      "publishedAt": "2026-12-13T23:55:41.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": []
+    },
+    {
+      "id": "862979c810dd3200",
+      "title": "先週のスマホニュースまとめ【12/7〜12/13】OPPO Find X10シリーズやREDMAGIC 12 Proが国内発表、Googleストアでホリデーセール…など",
+      "url": "https://orefolder.jp/2026/12/sp-news-2026-50/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-13T22:00:53.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 2,
+      "groups": [
+        "新製品・発表",
+        "スマホ・PC本体",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "fbf952d76306858c",
+      "title": "LiveWire files for bankruptcy as Harley-Davidson eyes its assets",
+      "url": "https://newatlas.com/motorcycles/livewire-electric-motorcycles-chapter-eleven/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-14T19:23:19.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "c45736c826c9b4cb",
+      "title": "The 8 Best Movies to Stream Right Now (December 2026)",
+      "url": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:18:03.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "fa327c0696a5a832",
+      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+      "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T18:03:33.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "7d26744f45f4f284",
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:55:49.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "cd3db826ec52b4e7",
+      "title": "Illuminated alarm clock wakes skiers up early on powder days",
+      "url": "https://newatlas.com/outdoors/powder-oracle-alarm-clock-skiers-powder-days/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:16:22.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "93300921d7e34d72",
+      "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
+      "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T17:03:51.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "a097b87451b32d6c",
+      "title": "遊び心と本格機構が共鳴する新章の幕開け【アラン・シルベスタイン】ブランド創設40周年を祝う特別仕様の3本組ボックスセット - WATCHNAVI Salon",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KS20xbWNSLUxOQ2NfdFMxdmdtMWNXcTFCekUwX0tGeGxKM3dXalZ5QVlYTE90VVlaUkdZajB2VFhRdUMwc3J3SDlISU5LM25fSnVTaQ?oc=5",
+      "source": "GetNavi web",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:15:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "1cb6ace61ccfb084",
+      "title": "モノの力で旅の満足度をアップする。進化形トラベルグッズで変わる旅の3シーン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rd2JLNDZOc2E3Q1hxSDdZZXRJN1RNM1BFUmQ0UVNWLVVwZ2pTZFNXSVJIbmxYT3ZvQ25LNjdUQ0lmcGxvcEdaamJERQ?oc=5",
+      "source": "GetNavi web",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:00:30.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "661075de3fd85aa8",
+      "title": "旅の思い出をノートに残す。準備から振り返りまで記録を楽しむトラベルジャーナル入門",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BNzFrYXFrQXlzazMxOC01SVNyMDNJRE9GTkROd1NZUl8wcGlpVml3c1BSamI5ZGljV3ZlY0YtZGRoOFNUeUpRRVhRWQ?oc=5",
+      "source": "GetNavi web",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:00:30.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "98fd7ebdb6d1300d",
+      "title": "旅の思い出を動画でシェアする。ジンバル＆アクションカメラで始める旅Vlogの3ステップ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvajM5NXdYNjNBNUtQbkdYLUl0TUdnNWFTLTRPVXVZRkRNWEdJSXpvSjZqZDVIMWhFZTE0dEFvYTVJRVlDX3ljV2kwTQ?oc=5",
+      "source": "GetNavi web",
+      "region": "国内",
+      "publishedAt": "2026-12-14T12:00:30.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "b497028f8792c7fc",
+      "title": "World's oldest wild bird and prolific mother is back on the nest at age 75",
+      "url": "https://newatlas.com/biology/world-oldest-wild-bird-wisdom/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:33:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "235ddf6177fc849f",
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "15bc94807de85d17",
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "url": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:45:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "dd94f8227ac1e424",
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "source": "WIRED",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "8e514bc0311b01e8",
+      "title": "Google Storeで「ホリデーセール」開催 Pixel 11 ProシリーズやPixel Watch 5などが対象",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news078.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-14T09:32:00.000Z",
       "stars": null,
       "reason": null,
       "score": 1,
@@ -1456,48 +2704,153 @@
       ]
     },
     {
-      "id": "7b2d933b106886b4",
-      "title": "Hot Mercedes electric simulates palpable gear changes & engine growl",
-      "url": "https://newatlas.com/automotive/mercedes-amg-c53-electric-sedan/",
+      "id": "f1513722ba2e439e",
+      "title": "Kodak revives microfilm that hackers can't touch – and can last 500 years",
+      "url": "https://newatlas.com/technology/kodak-microfilm-genus-archival-storage/",
       "source": "New Atlas",
       "region": "海外",
-      "publishedAt": "2026-12-13T07:03:00.000Z",
+      "publishedAt": "2026-12-14T09:27:00.000Z",
       "stars": null,
       "reason": null,
       "score": 1,
       "groups": []
     },
     {
-      "id": "658123405f3c0491",
-      "title": "The V8 is dead (at least in McLaren’s core supercar)",
-      "url": "https://newatlas.com/automotive/mclaren-ditches-v8/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-13T04:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "beb47fdb1ba8eb56",
-      "title": "Dolphin-like fins could make wave-powered robot boats go forever",
-      "url": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/",
-      "source": "New Atlas",
-      "region": "海外",
-      "publishedAt": "2026-12-13T00:03:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 1,
-      "groups": []
-    },
-    {
-      "id": "239fc136ab2c5305",
-      "title": "28%引き！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」【Amazon タイムセール】",
-      "url": "https://jetstream.blog/2026/12/13/asus-rt-be3600-go-amazon-timesale-20261213/",
-      "source": "Jetstream BLOG",
+      "id": "730c0298e4e121c1",
+      "title": "レバーロックで伸縮がスムーズに！ Leofotoのカーボン三脚「LMR-364C」写真と動画に対応",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tZXE2NTI2UE93RTVpdzZDUlhqN0hvQm9YUWRGcFFoS2trNlFGV0JVMnFYa1h3S2RpTjNGMUVLVDUzem9TbWdPUjRUZmc?oc=5",
+      "source": "GetNavi web",
       "region": "国内",
-      "publishedAt": "2026-12-13T08:48:37.000Z",
+      "publishedAt": "2026-12-14T08:45:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "9fecca337903e6c1",
+      "title": "CIOのGaN急速充電器やシリコンケーブルが最大50％オフ 12月15日から「Amazon クリスマスセール」開催",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news074.html",
+      "source": "ITmedia Mobile",
+      "region": "国内",
+      "publishedAt": "2026-12-14T07:33:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": [
+        "実務で使える周辺機器",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "3bd3dd00e88b5a16",
+      "title": "US Senate advances bill to lift supersonic ban after 53 years",
+      "url": "https://newatlas.com/aircraft/us-senate-lifts-supersonic-ban-after-half-century/",
+      "source": "New Atlas",
+      "region": "海外",
+      "publishedAt": "2026-12-14T05:11:56.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "7deb9984fab056ab",
+      "title": "WASHI【あなたのホーム画面見せてください 2026】",
+      "url": "https://orefolder.jp/2026/12/home2026-04/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:00:10.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "d96a14e1c75e6582",
+      "title": "【2026～2027年版】失敗しない10ギガ対応スイッチの選び方!! 10GbE対応の8ポートスイッチングハブ、6モデルを集めて動画で横並びレビュー【清水理史の「イニシャルB」チャンネル】",
+      "url": "https://internet.watch.impress.co.jp/docs/column/shimizumovie/2164235.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "cd0d1f55df3b35b0",
+      "title": "著作権侵害で閉鎖された海賊版サイトのURLを再利用し、正規サービスに誘導する試みが開始【やじうまWatch】",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2164429.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T01:56:26.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "797da07cfd25a03d",
+      "title": "LINEMOベストプランV（30GB）が2ヶ月間基本料0円！【LINEMO週穫祭】",
+      "url": "https://orefolder.jp/2026/12/linemo-weekly-202612-2/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T01:32:51.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "cc7f165a5826d13f",
+      "title": "ウォンテッドリー、不正アクセスを受け全サービス停止。約5500件のユーザー氏名などの情報流出確認",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2164410.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T01:09:47.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 1,
+      "groups": []
+    },
+    {
+      "id": "69288ff2ed5f1ed9",
+      "title": "ソフトバンク、年末大感謝モバイルセールを開催！Google Pixel 10aが一括64,728円、Galaxy S26+が月1円に",
+      "url": "https://orefolder.jp/2026/12/softbank-nenmatsu-mobile-sale-2026/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T08:44:59.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 0,
+      "groups": [
+        "スマホ・PC本体",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "5b9fc76ece4040e2",
+      "title": "Amazon、プライム特典を家族と共有できる「Amazonファミリー」を日本でも提供開始 ― Prime VideoやAmazon Photosも対象",
+      "url": "https://orefolder.jp/2026/12/amazon-family/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T06:26:40.000Z",
+      "stars": null,
+      "reason": null,
+      "score": 0,
+      "groups": [
+        "新製品・発表",
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "2a785c6518711d2d",
+      "title": "バッテリー駆動で軽量、最高6mまで飛ばせるJESIMAIK（ジェスマイク） の電動除雪機がセール中 除雪幅33cmの充電式除雪機「SS8720」は2万1980円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2164395.html",
+      "source": "INTERNET Watch",
+      "region": "国内",
+      "publishedAt": "2026-12-14T03:10:00.000Z",
       "stars": null,
       "reason": null,
       "score": 0,
@@ -1507,70 +2860,12 @@
       ]
     },
     {
-      "id": "67d1d6511f181432",
-      "title": "【広告】TECLAST T60Miniが41%オフの22,900円！UNISOC T7300搭載8.8インチタブレット",
-      "url": "https://orefolder.jp/2026/12/teclast-t60mini-pr/",
-      "source": "OREFOLDER",
-      "region": "国内",
-      "publishedAt": "2026-12-13T06:51:14.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 0,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "a01b98f88393e692",
-      "title": "+10%pt&4,010円引き！楽天スーパーDEAL「motorola edge 70 fusion」【2026年12月16日（水）まで】",
-      "url": "https://jetstream.blog/2026/12/13/motorola-edge-70-fusion-rakuten-superdeal-20261213/",
-      "source": "Jetstream BLOG",
-      "region": "国内",
-      "publishedAt": "2026-12-13T00:48:50.000Z",
-      "stars": null,
-      "reason": null,
-      "score": 0,
-      "groups": [
-        "スマホ・PC本体",
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "afc9bbeb56b58fea",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "source": "The Verge",
-      "region": "海外",
-      "publishedAt": "2026-12-13T15:34:23.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -1,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "3e8c5264663663e9",
-      "title": "Twelve South 2026 holiday deals up to 60% off: Airfly Drive CarPlay adapter, MagSafe chargers, more",
-      "url": "https://9to5mac.com/2026/12/13/twelve-south-holiday-deals-carplay-adapter-magsafe-chargers/",
-      "source": "9to5Mac",
-      "region": "海外",
-      "publishedAt": "2026-12-13T12:58:00.000Z",
-      "stars": null,
-      "reason": null,
-      "score": -1,
-      "groups": [
-        "減点対象（セール・広告色）"
-      ]
-    },
-    {
-      "id": "a28781f9531b3dd9",
-      "title": "The Ultrahuman Ring Pro is 22% off with our special discount code",
-      "url": "https://www.gsmarena.com/the_ultrahuman_ring_pro_is_22_off_with_our_special_discount_code-news-75873.php",
+      "id": "c6bcdf93aab84a2c",
+      "title": "Deals: Sony wireless headphones (over-ear and TWS) are on sale at Amazon US",
+      "url": "https://www.gsmarena.com/deals_sony_wireless_headphones_overear_and_tws_are_on_sale_at_amazon_us-news-75901.php",
       "source": "GSMArena",
       "region": "海外",
-      "publishedAt": "2026-12-13T00:31:02.000Z",
+      "publishedAt": "2026-12-14T17:49:03.000Z",
       "stars": null,
       "reason": null,
       "score": -1,
@@ -1579,12 +2874,12 @@
       ]
     },
     {
-      "id": "65d4aee7d96a1966",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "source": "TechCrunch",
+      "id": "21266d796b279bb4",
+      "title": "Deals: AirPods 5 $89, Pro 3 $100 off, MacBook Neo $80 off, Apple Watch SE 3 $179, more",
+      "url": "https://9to5mac.com/2026/12/14/deals-airpods-5-pro-3-macbook-neo-apple-watch/",
+      "source": "9to5Mac",
       "region": "海外",
-      "publishedAt": "2026-12-12T22:10:44.000Z",
+      "publishedAt": "2026-12-14T16:31:37.000Z",
       "stars": null,
       "reason": null,
       "score": -1,
@@ -1593,12 +2888,82 @@
       ]
     },
     {
-      "id": "27b5724071e48767",
-      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
-      "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
-      "source": "WIRED",
+      "id": "3a741f958ffa8652",
+      "title": "The best tech gift deals under $200",
+      "url": "https://www.androidauthority.com/tech-gift-deals-under-200-3745318/",
+      "source": "Android Authority",
       "region": "海外",
-      "publishedAt": "2026-12-13T10:45:00.000Z",
+      "publishedAt": "2026-12-14T14:30:37.000Z",
+      "stars": null,
+      "reason": null,
+      "score": -1,
+      "groups": [
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "fe653291ebedb2b7",
+      "title": "The best tech gift deals under $100",
+      "url": "https://www.androidauthority.com/tech-gift-deals-under-100-3744819/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T12:30:58.000Z",
+      "stars": null,
+      "reason": null,
+      "score": -1,
+      "groups": [
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "e29886137a46bd6a",
+      "title": "Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T11:45:47.000Z",
+      "stars": null,
+      "reason": null,
+      "score": -1,
+      "groups": [
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "35e25097793002d5",
+      "title": "Grab 32GB DDR5 at its lowest price since July and save $160, now $369",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/grab-32gb-ddr5-at-its-lowest-price-since-july-and-save-usd160-now-usd369-this-fast-v-color-ram-is-the-perfect-upgrade-for-your-gaming-pc-with-rgb-lighting-and-6-000-mt-s-speeds",
+      "source": "Tom's Hardware",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:39:28.000Z",
+      "stars": null,
+      "reason": null,
+      "score": -1,
+      "groups": [
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "bdd79f909d687fd9",
+      "title": "The best tech gift deals under $50",
+      "url": "https://www.androidauthority.com/tech-gift-deals-under-50-3744775/",
+      "source": "Android Authority",
+      "region": "海外",
+      "publishedAt": "2026-12-14T10:00:11.000Z",
+      "stars": null,
+      "reason": null,
+      "score": -1,
+      "groups": [
+        "減点対象（セール・広告色）"
+      ]
+    },
+    {
+      "id": "3e72d8f84eaad9b6",
+      "title": "YOCOEIのUSB急速充電器が50%オフ！33Wが890円、45Wが1,490円に",
+      "url": "https://orefolder.jp/2026/12/yocoei-charger-sale-202612/",
+      "source": "OREFOLDER",
+      "region": "国内",
+      "publishedAt": "2026-12-14T10:00:04.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
@@ -1607,12 +2972,12 @@
       ]
     },
     {
-      "id": "d2e9e42363c6127e",
-      "title": "40%引き！SwanScout「Fitbit Air/Edge専用トラベル充電器」【Amazon タイムセール】",
-      "url": "https://jetstream.blog/2026/12/13/swanscout-514fa-fitbit-air-edge-amazon-timesale-20261213/",
-      "source": "Jetstream BLOG",
+      "id": "0414d2a7517d0d9d",
+      "title": "カメラバッグや撮影アイテムがお買い得！ VANGUARD公式サイトと楽天市場でクリスマスセール",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42bnI1ZWZDMUNsbTNuZElMb2xmWlFrTjhyaExKUE5DM21Ed253RkFQMVF1ZDRWTlpyaDJsNEJGbXREMkhEQS1VYTN6Xzk?oc=5",
+      "source": "GetNavi web",
       "region": "国内",
-      "publishedAt": "2026-12-13T08:48:29.000Z",
+      "publishedAt": "2026-12-14T02:15:00.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
@@ -1621,12 +2986,12 @@
       ]
     },
     {
-      "id": "2047be0e18a2f085",
-      "title": "SwitchBot「24時間限定タイムセール」2026年12月15日（火）開催",
-      "url": "https://jetstream.blog/2026/12/13/switchbot-24-hour-time-sale-20261215/",
-      "source": "Jetstream BLOG",
+      "id": "b61ebcb2e4fb3157",
+      "title": "バッファローのWi-FiルーターがAmazonでタイムセール中 2.5Gbps対応Wi-Fi 7ルーター「WSR6500BE6P/N10G」は2万8780円",
+      "url": "https://internet.watch.impress.co.jp/docs/shopping/2164393.html",
+      "source": "INTERNET Watch",
       "region": "国内",
-      "publishedAt": "2026-12-13T00:19:20.000Z",
+      "publishedAt": "2026-12-14T01:30:00.000Z",
       "stars": null,
       "reason": null,
       "score": -2,
